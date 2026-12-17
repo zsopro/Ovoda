@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101a35"/><stop offset="1" stop-color="#1c2850"/></linearGradient><linearGradient id="hero" x2="1" y2="1"><stop stop-color="#6757d9"/><stop offset="1" stop-color="#287fa8"/></linearGradient><style>
+.t{font-family:Inter,Arial,sans-serif;fill:#f5f7ff}.muted{fill:#aab6d4;font-family:Inter,Arial,sans-serif}.card{fill:#202d50;stroke:#3a4b73;stroke-width:1.5}.small{font-size:16px}.body{font-size:20px}.head{font-size:28px;font-weight:700}.tag{font-size:14px;font-weight:600}
+</style></defs>
+<rect width="1440" height="960" fill="url(#bg)"/>
+<rect x="0" y="0" width="1440" height="84" fill="#111b36"/>
+<circle cx="54" cy="42" r="23" fill="#5f6fe0"/><path d="M42 48 Q54 25 66 48 M46 40 Q54 30 62 40" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<text x="91" y="51" class="t" font-size="29" font-weight="700">ÓvodaKom</text><text x="265" y="50" class="muted small">INTÉZMÉNYI PORTÁL</text>
+<text x="1130" y="50" class="muted small">Teszt felhasználó ▾</text>
+<rect x="34" y="112" width="258" height="808" rx="20" fill="#151f3d" stroke="#344466"/>
+<text x="62" y="160" class="muted tag">FŐMENÜ</text>
+<rect x="50" y="184" width="226" height="54" rx="12" fill="#394b80"/><text x="78" y="219" class="t body" font-weight="700">⌂  Áttekintés</text>
+<g class="t body"><text x="78" y="282">▣  Üzenetek</text><text x="78" y="344">▦  Éves naptár</text><text x="78" y="406">◎  Gyermekek</text><text x="78" y="468">▤  Beiratkozás</text><text x="78" y="530">✓  Szavazások</text><text x="78" y="592">▧  Dokumentumtár</text></g>
+<path d="M58 635H268" stroke="#344466"/><text x="78" y="680" class="muted small">Intézményi beállítások</text><text x="78" y="725" class="muted small">Súgó és támogatás</text>
+<text x="332" y="151" class="muted small">A ÓVODA · NAPOCSKA CSOPORT</text><text x="332" y="205" class="t" font-size="40" font-weight="700">Jó reggelt!</text><text x="332" y="241" class="muted body">Itt találod az óvoda legfontosabb aktuális információit.</text>
+<rect x="332" y="276" width="1068" height="178" rx="22" fill="url(#hero)"/>
+<text x="370" y="330" class="t tag">KÖVETKEZŐ PROGRAM</text><text x="370" y="380" class="t" font-size="34" font-weight="700">Téli ünnepi készülődés</text><text x="370" y="418" class="t body">December 18. · 09:30 · Napocska csoport</text>
+<rect x="1192" y="325" width="164" height="58" rx="14" fill="#ffffff" opacity=".17"/><text x="1212" y="361" class="t small">Részletek →</text>
+<text x="332" y="508" class="t head">Gyors áttekintés</text>
+<g><rect x="332" y="532" width="250" height="116" rx="16" class="card"/><text x="356" y="572" class="muted small">OLVASATLAN ÜZENET</text><text x="356" y="619" class="t" font-size="34" font-weight="700">3</text>
+<rect x="604" y="532" width="250" height="116" rx="16" class="card"/><text x="628" y="572" class="muted small">KÖVETKEZŐ PROGRAM</text><text x="628" y="619" class="t" font-size="34" font-weight="700">Holnap</text>
+<rect x="876" y="532" width="250" height="116" rx="16" class="card"/><text x="900" y="572" class="muted small">AKTUÁLIS KÖZLEMÉNY</text><text x="900" y="619" class="t" font-size="34" font-weight="700">2 új</text>
+<rect x="1148" y="532" width="252" height="116" rx="16" class="card"/><text x="1172" y="572" class="muted small">BEIRATKOZÁS</text><text x="1172" y="619" class="t" font-size="34" font-weight="700">Áttekintés</text></g>
+<text x="332" y="704" class="t head">Közelgő események</text>
+<rect x="332" y="728" width="660" height="154" rx="16" class="card"/>
+<g class="t body"><text x="360" y="772" font-weight="700">DEC 18. · Téli ünnepi készülődés</text><text x="360" y="812">09:30 · Napocska csoport</text><text x="360" y="852">Hozni: váltóruha és egy kis ünnepi hangulat</text></g>
+<rect x="1014" y="728" width="386" height="154" rx="16" class="card"/><text x="1042" y="772" class="t body" font-weight="700">Fontos közlemény</text><text x="1042" y="812" class="muted small">A heti program frissült.</text><text x="1042" y="850" class="muted small">Megnyitás →</text>
+<text x="332" y="922" class="muted small">KONCEPCIÓTERV · FIKTÍV ADATOK · A VÉGLEGES SZEREPKÖRÖS NÉZETEK MÉG PONTOSÍTANDÓK</text>
+</svg>
