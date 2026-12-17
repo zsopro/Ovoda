@@ -10,7 +10,7 @@ DATA-CLASS: none
 
 Repository: zsopro/Ovoda  
 Ág: te_test_com  
-Verzió: 1.3 | Dátum: 2026-12-17
+Verzió: 1.4 | Dátum: 2026-12-17
 
 ## Modulnyilvántartás
 
@@ -26,6 +26,9 @@ Verzió: 1.3 | Dátum: 2026-12-17
 | MOD-M1-WEB | Webes kliens | Kezdőoldal, navigáció, szerepkör szerinti felület | UX-koncepció; frontend nincs |
 | MOD-M1-ANDROID | Android kliens | Mobilalkalmazás API-kliensként | Későbbi |
 | MOD-M2-MSG/CAL/NOTIFY | Kommunikáció | Üzenetek, naptár, értesítések | Tervezett |
+| MOD-M5-PROFILE | Profilok | Felhasználói profilok és fiókbeállítások | Tervezett |
+| MOD-M5-CHILD-FAMILY | Gyermek- és családkezelés | Gyermekprofilok, gondviselői kapcsolatok, csoporttagságok | Tervezett; M5-ben, a jogosultsági alapok után |
+| MOD-M6-INSTITUTION | Intézményi adminisztráció | Intézményi beállítások, értesítések, audit | Tervezett |
 | MOD-M3-POLL | Szavazások | SZMK és intézményi szavazások | Tervezett |
 | MOD-M4-ENROLL/DOCS | Beiratkozás és dokumentumok | Digitális ügyintézés és dokumentumtár | Tervezett |
 
@@ -65,6 +68,7 @@ Verzió: 1.3 | Dátum: 2026-12-17
 | FILE-DOC-STATUS-001 | docs/fejlesztesi_allapotjelentes_2026-12-17.md | MOD-M0-CORE | CI and implementation evidence | project owner, developers |
 | FILE-DOC-PROJECT-001 | docs/projektleiras.md | MOD-M0-CORE | product scope | all modules |
 | FILE-DOC-ROADMAP-001 | docs/tovabbi_fejlesztesek.md | MOD-M0-CORE | project scope | module owners |
+| FILE-DOC-WEB-ROADMAP-001 | docs/elso_mukodo_weboldal_fejlesztesi_terv.md | MOD-M0-CORE | project scope, UX concept, tenant foundation | MOD-M1-WEB, MOD-M2-MSG/CAL, MOD-M5-PROFILE, MOD-M5-CHILD-FAMILY, MOD-M6-INSTITUTION, MOD-M7-TEST |
 | FILE-DOC-ROLE-MATRIX-001 | docs/jogosultsagi_matrix.md | MOD-M0-AUTHZ | role and tenant model | authorization implementation, tests |
 | FILE-DOC-NAV-CONCEPT-001 | docs/kezdooldal_es_navigacio.md | MOD-M1-WEB | two SVG design assets | frontend implementation |
 
