@@ -17,7 +17,7 @@ Több óvodát kiszolgáló, moduláris digitális kommunikációs és intézmé
 - [Kezdőoldal UI-terv (SVG)](assets/ui/kezdooldal-attekintes.svg)
 - [Navigációs térkép (SVG)](assets/ui/navigacios-terkep.svg)
 
-## Alapelv
+## Technológiai alap\n- PHP 8.2+ és Laravel 12 backend.\n- PostgreSQL adatbázis.\n- HTML/CSS/JavaScript webes kliens; későbbi mobilkliens dokumentált API-n keresztül.\n- Első API ellenőrző végpont: `GET /api/health`.\n\nA backend telepítéséhez Composer és PostgreSQL szükséges. A tényleges telepítési és migrációs ellenőrzés még hátravan.\n\n## Alapelv
 Az első prototípus kizárólag fiktív tesztadatokat használ. Nem kezelünk valódi gyermekadatokat, egészségügyi adatokat, TAJ-számot vagy valódi családi elérhetőségeket. Éles óvodai használat csak a tényleges adatkezelési szerepek, szerződések, tájékoztatók és biztonsági feltételek rendezése után indulhat.
 
 ## Nyomon követhetőség
