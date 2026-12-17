@@ -1,0 +1,20 @@
+#!/usr/bin/env php
+<?php
+/**
+ * FILE-ID: FILE-BOOT-ARTISAN-001
+ * MODULE: MOD-M0-CORE
+ * PURPOSE: Laravel CLI entry point for migrations, tests and local development.
+ * DEPENDS_ON: FILE-BOOT-APP-001
+ * USED_BY: developers, CI
+ * ACCESS: developer-cli
+ * DATA-CLASS: none
+ */
+define('LARAVEL_START', microtime(true));
+
+require __DIR__.'/vendor/autoload.php';
+
+$app = require_once __DIR__.'/bootstrap/app.php';
+
+$status = $app->handleCommand(new Symfony\\Component\\Console\\Input\\ArgvInput());
+
+exit($status);
