@@ -39,3 +39,15 @@ Ez a felület demonstrációs prototípus. A műveleti napló csak a böngésző
 `demo/index.html` → `demo/ovodakom-mintaadatok.csv`
 
 A két fájl együtt alkotja az önálló bemutatóegységet. A backend adatmodellhez később külön, ellenőrzött import- és jogosultsági réteg kapcsolható; a CSV-t nem szabad éles adatbázisnak tekinteni.
+
+
+## Két külön szerepkörű bemutatófelület
+
+A `demo/index.html` fájl szerepkörváltóval két, egymástól elkülönített nézetet tartalmaz:
+
+- **Intézményvezetői nézet:** intézményi áttekintés, mindhárom csoport, mind a 60 gyermek kereshető listája, gyermekadatlapok és gondviselői adatok, intézményi eseménynaptár, közlemények és műveleti napló.
+- **Szülői nézet:** a három fiktív család egyikének kiválasztása után csak a kiválasztott gyermek adatai, a saját gondviselői kapcsolati adatok, a gyermek csoportjának eseményei és a szülőknek szóló mintaüzenetek jelennek meg. Más gyermekek listája és más családok adatai nem jelennek meg ebben a nézetben.
+
+A szülői fiókválasztó három bemutatócsaládot kínál (csoportonként egyet), a CSV első gyermekrekordjának első gondviselőjével. A szerepkörváltó és a családfiók-váltó demonstrációs célú.
+
+**Biztonsági megjegyzés:** ez nem valódi bejelentkezés és nem szerveroldali jogosultságkezelés. A statikus CSV minden látogató számára elérhető, ezért kizárólag fiktív adatokkal publikálható. Éles rendszerben hitelesített felhasználói munkamenet, intézményhez és gyermekhez kötött szerveroldali hozzáférés-ellenőrzés, naplózás és adatvédelmi kontroll szükséges.
