@@ -30,7 +30,7 @@ Dátum: 2026-12-17 | Repository: zsopro/Ovoda | Ág: te_test_com
 - Tartalmaz mobilmenüt, bemutatkozó részt, funkció- és moduláttekintést, adatvédelmi tájékoztatást és GitHub-hivatkozást.
 - A felület kizárólag bemutató; nem végez valódi bejelentkezést és nem kezel személyes adatot.
 - A README, a fájltérkép és a központi nyilvántartás frissült.
-- A GitHub Pages tényleges publikálási állapotát és az élő URL elérhetőségét külön ellenőrizni kell; a fájl GitHubra mentése önmagában még nem bizonyítja a webes közzétételt.
+- A GitHub Pages build és deploy workflow sikeresen lefutott a `te_test_com` ág `e34135794cdaf1bb7bd4269d2dff04b009ff0af2` commitján. A közzétételi cím: https://zsopro.github.io/Ovoda/ .
 
 ## Újonnan rögzített termékterjedelem
 - A teljes M7-es célverzió része a felhasználói profilok, gyermekprofilok és családi/gondviselői kapcsolatok kezelése (M5).
@@ -46,7 +46,7 @@ Dátum: 2026-12-17 | Repository: zsopro/Ovoda | Ág: te_test_com
 - Fájlmetaadatok automatikus CI-validátora.
 - Frontend.
 
-Ezért a kód és a CI-konfiguráció létrehozott állapotú, de a tényleges futtatás és validáció még nem bizonyított; éles használatra nem kész.
+A statikus bemutatóoldal GitHub Pages-en publikálva van. A Laravel backend ettől különálló: a CI migrációs lépése jelenleg hibával leáll, ezért a backend és az adatbázis-funkciók még nem tekinthetők működőnek vagy éles használatra késznek.
 
 ## Következő lépések
 1. GitHub Actions első futásának ellenőrzése; hibák javítása a `te_test_com` ágon.
