@@ -72,6 +72,8 @@ Verzió: 1.4 | Dátum: 2026-12-17
 | FILE-DOC-ROLE-MATRIX-001 | docs/jogosultsagi_matrix.md | MOD-M0-AUTHZ | role and tenant model | authorization implementation, tests |
 | FILE-DOC-NAV-CONCEPT-001 | docs/kezdooldal_es_navigacio.md | MOD-M1-WEB | two SVG design assets | frontend implementation |
 
+| FILE-WEB-PUBLIC-HOME-001 | index.html | MOD-M1-WEB | none (static HTML/CSS/JS) | GitHub Pages public entry point, public visitors |
+
 ## Fontos azonosítók
 
 - A FILE-ID egy fájl tartós azonosítója; fájl átnevezésekor is változatlan marad.
