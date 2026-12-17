@@ -32,5 +32,16 @@
     "sort-packages": true
   },
   "minimum-stability": "stable",
-  "prefer-stable": true
+  "prefer-stable": true,
+  "extra": {
+    "ovodakom": {
+      "FILE-ID": "FILE-COMPOSER-001",
+      "MOD-ID": "MOD-M0-CORE",
+      "PURPOSE": "Declare PHP runtime dependencies, autoloading and test commands.",
+      "DEPENDS_ON": "PHP 8.2+, Composer",
+      "USED_BY": "GitHub Actions CI, Laravel bootstrap, backend developers",
+      "ACCESS": "build-configuration",
+      "DATA-CLASS": "none"
+    }
+  }
 }
