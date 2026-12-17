@@ -11,11 +11,17 @@ Több óvodát kiszolgáló, moduláris digitális kommunikációs és intézmé
 - [További fejlesztési terv](docs/tovabbi_fejlesztesek.md)
 - [Jogosultsági mátrix](docs/jogosultsagi_matrix.md)
 - [Kezdőoldal és navigációs koncepció](docs/kezdooldal_es_navigacio.md)
+- [Fejlesztési állapotjelentés – 2026-12-17](docs/fejlesztesi_allapotjelentes_2026-12-17.md)
+- [Modul- és fájlazonosítási nyilvántartás](docs/modul_es_fajl_nyilvantartas.md)
+- [Modulfüggőségi térkép](docs/modul_fuggosegi_terkep.md)
 - [Kezdőoldal UI-terv (SVG)](assets/ui/kezdooldal-attekintes.svg)
 - [Navigációs térkép (SVG)](assets/ui/navigacios-terkep.svg)
 
 ## Alapelv
 Az első prototípus kizárólag fiktív tesztadatokat használ. Nem kezelünk valódi gyermekadatokat, egészségügyi adatokat, TAJ-számot vagy valódi családi elérhetőségeket. Éles óvodai használat csak a tényleges adatkezelési szerepek, szerződések, tájékoztatók és biztonsági feltételek rendezése után indulhat.
+
+## Nyomon követhetőség
+Minden új fájl FILE-ID-t, minden funkcionális modul MOD-ID-t kap. A függőségeket, használó modulokat és hozzáférési szinteket a docs/modul_es_fajl_nyilvantartas.md tartja nyilván. A modulkapcsolatokat a docs/modul_fuggosegi_terkep.md dokumentálja.
 
 ## Fejlesztési korlátozás
 A jelen munkafolyamat kizárólag a `te_test_com` ágon dolgozik. A `main` ágat nem módosítjuk.
