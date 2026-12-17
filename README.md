@@ -1,5 +1,7 @@
 # ÓvodaKom
 
+<!-- FILE-ID: FILE-DOC-README-001 | MODULE: MOD-M0-CORE | PURPOSE: Repository entry point and documentation index | DEPENDS_ON: project documentation | USED_BY: developers and contributors | ACCESS: public-read | DATA-CLASS: none -->
+
 Több óvodát kiszolgáló, moduláris digitális kommunikációs és intézményi platform.
 
 **Aktív fejlesztési ág:** `te_test_com`  
@@ -14,6 +16,7 @@ Több óvodát kiszolgáló, moduláris digitális kommunikációs és intézmé
 - [Fejlesztési állapotjelentés – 2026-12-17](docs/fejlesztesi_allapotjelentes_2026-12-17.md)
 - [Modul- és fájlazonosítási nyilvántartás](docs/modul_es_fajl_nyilvantartas.md)
 - [Modulfüggőségi térkép](docs/modul_fuggosegi_terkep.md)
+- [Fájlazonosítási és kapcsolati szabvány](docs/file_azonosito_es_kapcsolati_szabvany.md)
 - [Kezdőoldal UI-terv (SVG)](assets/ui/kezdooldal-attekintes.svg)
 - [Navigációs térkép (SVG)](assets/ui/navigacios-terkep.svg)
 
