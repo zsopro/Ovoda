@@ -23,6 +23,8 @@ Dátum: 2026-12-17 | Repository: zsopro/Ovoda | Ág: te_test_com
 - Fájlazonosítási szabvány létrehozva; a composer.json, .gitignore, SVG-tervek és README metaadatot kapott.
 - A központi fájl- és modulnyilvántartás, fájltérkép és függőségi térkép frissítve.
 
+- Első működő webes kiadás szakaszterve elkészült és a fájlazonosító-nyilvántartásba bekerült.
+
 ## Még nincs igazolva
 - A GitHub Actions workflow tényleges futása és zöld eredménye.
 - Composer függőségek telepítése, Laravel boot, migrációk és PHPUnit tesztek sikeres futása.
@@ -39,6 +41,6 @@ Ezért a kód és a CI-konfiguráció létrehozott állapotú, de a tényleges f
 2. FILE-ID/MOD-ID metaadat-ellenőrző hozzáadása a CI-hez.
 3. Hitelesítési folyamat befejezése.
 4. Teljes jogosultsági motor és A/B intézményes negatív tesztek.
-5. Csak ezek után üzleti adatot visszaadó API és frontend.
+5. M1 webes váz a részletes ütemterv szerint; utána M2 fiók/e-mail/tagság, M3 kommunikáció és M4 éves naptár.
 
 A módosítások kizárólag a `te_test_com` ágra kerülnek; a `main` ágat nem módosítottuk.
