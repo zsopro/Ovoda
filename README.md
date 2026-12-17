@@ -17,6 +17,7 @@ Több óvodát kiszolgáló, moduláris digitális kommunikációs és intézmé
 - [Modul- és fájlazonosítási nyilvántartás](docs/modul_es_fajl_nyilvantartas.md)
 - [Modulfüggőségi térkép](docs/modul_fuggosegi_terkep.md)
 - [Fájlazonosítási és kapcsolati szabvány](docs/file_azonosito_es_kapcsolati_szabvany.md)
+- [Első működő weboldal – szakaszokra bontott fejlesztési terv](docs/elso_mukodo_weboldal_fejlesztesi_terv.md)
 - [Kezdőoldal UI-terv (SVG)](assets/ui/kezdooldal-attekintes.svg)
 - [Navigációs térkép (SVG)](assets/ui/navigacios-terkep.svg)
 
