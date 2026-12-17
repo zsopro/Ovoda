@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17243d">
+  <meta name="description" content="ÓvodaKom – átlátható kommunikáció, éves programnaptár és közös óvodai információk egy helyen.">
+  <title>ÓvodaKom – Kapcsolatban, egy helyen</title>
+  <style>
+    :root{color-scheme:light;--ink:#17243d;--muted:#66738a;--navy:#17243d;--navy2:#223453;--purple:#6b63d9;--blue:#4b9cc7;--mint:#dff4ee;--paper:#f6f8fc;--line:#e4e9f1;--white:#fff;--shadow:0 18px 55px rgba(27,44,75,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(16px);border-bottom:1px solid rgba(228,233,241,.85)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-size:1.23rem;font-weight:850;letter-spacing:-.04em}.brandmark{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,#7770e7,#3b9fbb);display:grid;place-items:center;color:#fff;box-shadow:0 7px 18px #6b63d944}.brandmark svg{width:27px}.navlinks{display:flex;align-items:center;gap:27px;color:#536178;font-size:.92rem;font-weight:650}.navlinks a:hover{color:var(--purple)}.navactions{display:flex;gap:10px;align-items:center}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:13px;border:1px solid transparent;font-weight:750;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--purple);color:white;box-shadow:0 9px 22px #6b63d933}.btn-quiet{background:#fff;border-color:var(--line);color:var(--ink)}.menu-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:12px;padding:10px;color:var(--ink)}
+    .hero{position:relative;overflow:hidden;padding:80px 0 74px;background:radial-gradient(ellipse at 85% 20%,#e0e8ff 0,transparent 36%),linear-gradient(120deg,#f8f9ff,#eef7f7)}.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:55px}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid #dfe3f7;background:#fff9;padding:7px 12px;border-radius:999px;color:#5e59bd;font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.dot{width:8px;height:8px;border-radius:50%;background:#58b99b;box-shadow:0 0 0 4px #58b99b22}.hero h1{font-size:clamp(2.6rem,5vw,4.55rem);line-height:1.04;letter-spacing:-.065em;margin:22px 0 20px;max-width:650px}.hero h1 span{background:linear-gradient(90deg,#6b63d9,#399eb6);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:1.13rem;color:#59677d;max-width:570px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 22px}.micro{font-size:.84rem;color:#7a879a}.visual{position:relative;min-height:420px;display:grid;place-items:center}.orb{position:absolute;width:390px;height:390px;border-radius:50%;background:linear-gradient(140deg,#d9e1ff,#d9f3ed);filter:blur(1px)}.app-card{position:relative;width:min(100%,480px);padding:22px;border:1px solid #ffffffd9;border-radius:25px;background:#ffffffdf;backdrop-filter:blur(12px);box-shadow:0 28px 80px #293e681c;transform:rotate(1.5deg)}.app-head{display:flex;align-items:center;justify-content:space-between;padding-bottom:16px;border-bottom:1px solid var(--line)}.app-head strong{font-size:.98rem}.avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#e8e7ff;color:#5b55c6;font-weight:800}.welcome{padding:18px 0 14px}.welcome small{color:#8792a5;font-weight:700}.welcome h3{margin:4px 0;font-size:1.35rem;letter-spacing:-.04em}.event{padding:15px;border-radius:17px;color:#fff;background:linear-gradient(110deg,#6b63d9,#398eaf);display:flex;align-items:center;gap:14px}.datebox{background:#ffffff26;border:1px solid #ffffff44;border-radius:12px;padding:8px 11px;text-align:center;min-width:53px}.datebox b{font-size:1.3rem;display:block;line-height:1.1}.event small{opacity:.82}.event strong{display:block}.mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:13px}.mini{padding:14px;border:1px solid var(--line);border-radius:15px;background:white}.mini small{color:#7d899b}.mini b{display:block;font-size:1.2rem;margin-top:3px}.float-note{position:absolute;right:-4px;bottom:18px;padding:13px 17px;border-radius:15px;background:#fff;box-shadow:var(--shadow);font-size:.85rem;font-weight:750;transform:rotate(-3deg)}
+    section{padding:78px 0}.section-head{text-align:center;max-width:690px;margin:0 auto 38px}.kicker{color:#6b63d9;text-transform:uppercase;letter-spacing:.13em;font-weight:850;font-size:.76rem}.section-head h2{font-size:clamp(2rem,3.7vw,3rem);letter-spacing:-.055em;line-height:1.12;margin:12px 0}.section-head p{color:var(--muted);font-size:1.04rem}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{padding:25px;border:1px solid var(--line);border-radius:20px;background:#fff;box-shadow:0 8px 28px #20375b08}.feature-icon{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:1.35rem;background:#efefff;margin-bottom:17px}.feature:nth-child(2) .feature-icon{background:#e5f5f1}.feature:nth-child(3) .feature-icon{background:#fff1df}.feature h3{margin:0 0 8px;font-size:1.12rem}.feature p{margin:0;color:var(--muted);font-size:.94rem}.feature-tag{display:inline-block;margin-top:17px;padding:5px 9px;border-radius:999px;background:#f1f3f8;color:#66738a;font-size:.72rem;font-weight:800}
+    .modules{background:#fff}.module-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.module{padding:19px;border:1px solid var(--line);border-radius:17px;background:#fff;min-height:155px}.module .symbol{font-size:1.35rem}.module h3{font-size:.98rem;margin:10px 0 4px}.module p{font-size:.82rem;color:var(--muted);margin:0}.status{display:inline-block;margin-top:12px;color:#a06a20;background:#fff5e5;padding:4px 8px;border-radius:99px;font-size:.68rem;font-weight:850}
+    .how-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}.how-copy h2{font-size:clamp(2rem,3.5vw,2.8rem);letter-spacing:-.05em;line-height:1.1}.how-copy p{color:var(--muted)}.steps{display:grid;gap:14px}.step{display:flex;gap:15px;padding:17px;border:1px solid var(--line);border-radius:17px;background:white}.step-no{flex:0 0 38px;height:38px;border-radius:12px;display:grid;place-items:center;background:#eeedff;color:#5e58c7;font-weight:850}.step h3{font-size:.98rem;margin:0 0 3px}.step p{margin:0;color:var(--muted);font-size:.86rem}
+    .privacy{background:#edf5f5}.privacy-card{display:flex;align-items:center;gap:22px;padding:27px 30px;border-radius:22px;background:#fff;border:1px solid #dcebe8}.privacy-icon{width:54px;height:54px;flex:0 0 54px;border-radius:17px;background:#dff4ee;display:grid;place-items:center;font-size:1.5rem}.privacy h3{margin:0 0 5px}.privacy p{margin:0;color:var(--muted);font-size:.92rem}
+    .cta{padding:68px 0;background:linear-gradient(120deg,#202f50,#34436a);color:white;text-align:center}.cta h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.05em;margin:0 0 12px}.cta p{color:#c4cce0;max-width:600px;margin:0 auto 25px}.cta .btn{background:white;color:#283654}.footer{padding:30px 0;background:#142039;color:#b9c4d8}.footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer .brand{color:#fff}.footer small{font-size:.78rem}
+    .notice{position:fixed;inset:auto 18px 18px auto;z-index:40;max-width:min(360px,calc(100% - 36px));padding:14px 17px;border-radius:14px;background:#17243d;color:white;box-shadow:var(--shadow);opacity:0;transform:translateY(12px);pointer-events:none;transition:.2s}.notice.show{opacity:1;transform:translateY(0)}
+    @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:18px}.hero-copy{text-align:center}.hero h1,.lead{margin-left:auto;margin-right:auto}.hero-actions{justify-content:center}.visual{min-height:390px}.features{grid-template-columns:repeat(2,1fr)}.module-grid{grid-template-columns:repeat(2,1fr)}.how-grid{grid-template-columns:1fr;gap:25px}}
+    @media(max-width:680px){.wrap{width:min(100% - 30px,560px)}.nav{height:66px}.navlinks{display:none;position:absolute;left:15px;right:15px;top:72px;padding:14px;background:white;border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:0}.navlinks.open{display:flex}.navlinks a{padding:12px}.navactions .btn{display:none}.menu-toggle{display:inline-flex}.hero{padding:55px 0 48px}.hero h1{font-size:2.7rem}.lead{font-size:1rem}.visual{min-height:335px}.orb{width:290px;height:290px}.app-card{padding:16px;transform:none}.float-note{right:0;bottom:-3px}.features{grid-template-columns:1fr}.module-grid{grid-template-columns:1fr 1fr;gap:10px}.module{padding:14px;min-height:150px}.section-head{text-align:left}.section-head h2{font-size:2.1rem}.section-head{margin-bottom:26px}section{padding:58px 0}.privacy-card{align-items:flex-start;padding:20px}.footer-row{align-items:flex-start;flex-direction:column}.cta{padding:55px 0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="ÓvodaKom kezdőlap">
+        <span class="brandmark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M5 19c4-8 7-11 11-11s7 3 11 11M8 21c3-4 5-6 8-6s5 2 8 6M13 24h6" stroke="white" stroke-width="2.4" stroke-linecap="round"/><circle cx="16" cy="7" r="2" fill="white"/></svg></span>
+        <span>ÓvodaKom</span>
+      </a>
+      <nav class="navlinks" id="navlinks" aria-label="Fő navigáció">
+        <a href="#rolunk">A platformról</a><a href="#funkciok">Funkciók</a><a href="#modulok">Modulok</a><a href="#biztonsag">Adatvédelem</a>
+      </nav>
+      <div class="navactions"><a class="btn btn-quiet" href="#modulok">Funkciók megtekintése</a><a class="btn btn-primary" href="#kapcsolat">Kapcsolat</a><button class="menu-toggle" id="menuToggle" aria-label="Menü megnyitása" aria-expanded="false">☰</button></div>
+    </div>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="dot"></span> Közös tér az óvodai mindennapokhoz</span>
+          <h1>Óvoda és család.<br><span>Kapcsolatban,</span><br>egy helyen.</h1>
+          <p class="lead">Az ÓvodaKom célja, hogy az óvodai információk, üzenetek, programok és fontos teendők átláthatóan, könnyen elérhető helyen legyenek.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#funkciok">Ismerd meg a platformot <span aria-hidden="true">→</span></a><a class="btn btn-quiet" href="#modulok">Tervezett modulok</a></div>
+          <p class="micro">Első bemutató változat · Fiktív tartalmakkal · Fejlesztés alatt</p>
+        </div>
+        <div class="visual" aria-label="Az alkalmazás felületét szemléltető bemutató kártya">
+          <div class="orb"></div>
+          <div class="app-card">
+            <div class="app-head"><strong>ÓvodaKom · Áttekintés</strong><span class="avatar">O</span></div>
+            <div class="welcome"><small>MINTA FELÜLET · NAPOCSKA CSOPORT</small><h3>Jó reggelt!</h3><span class="micro">Minden fontos információ egy helyen.</span></div>
+            <div class="event"><span class="datebox"><b>18</b><small>DEC</small></span><span><small>KÖVETKEZŐ PROGRAM</small><strong>Téli készülődés</strong><small>09:30 · Minta esemény</small></span></div>
+            <div class="mini-grid"><div class="mini"><small>ÜZENETEK</small><b>Áttekintés</b></div><div class="mini"><small>ÉVES NAPTÁR</small><b>Programok</b></div></div>
+          </div>
+          <div class="float-note">✦ Átlátható óvodai kommunikáció</div>
+        </div>
+      </div>
+    </section>
+    <section id="rolunk">
+      <div class="wrap">
+        <div class="section-head"><span class="kicker">Mi az ÓvodaKom?</span><h2>Egy közös digitális felület az óvodai közösségnek</h2><p>Olyan platformot építünk, amely segíti az óvodák és a családok közötti mindennapi kapcsolattartást – egyszerűen, átláthatóan és jogosultságokkal védetten.</p></div>
+        <div class="features" id="funkciok">
+          <article class="feature"><div class="feature-icon">💬</div><h3>Kapcsolattartás</h3><p>Intézményi közlemények és célzott üzenetek, hogy a fontos információk ne vesszenek el.</p><span class="feature-tag">Kiemelt alapfunkció</span></article>
+          <article class="feature"><div class="feature-icon">🗓️</div><h3>Éves programnaptár</h3><p>Óvodai és csoportos események, ünnepségek, kirándulások és emlékeztetők egy helyen.</p><span class="feature-tag">Kiemelt alapfunkció</span></article>
+          <article class="feature"><div class="feature-icon">🤝</div><h3>Családi kapcsolatok</h3><p>Külön felhasználói fiókok és ellenőrzött gondviselői kapcsolatok a gyermekekhez.</p><span class="feature-tag">Tervezett modul</span></article>
+        </div>
+      </div>
+    </section>
+    <section class="modules" id="modulok">
+      <div class="wrap">
+        <div class="section-head"><span class="kicker">Moduláris felépítés</span><h2>Fokozatosan bővülő lehetőségek</h2><p>Az első webes változat az alapokra koncentrál. A további modulok ugyanabba az egységes rendszerbe illeszkednek majd.</p></div>
+        <div class="module-grid">
+          <article class="module"><span class="symbol">📣</span><h3>Közlemények</h3><p>Intézményi és csoportinformációk.</p><span class="status">Fejlesztés alatt</span></article>
+          <article class="module"><span class="symbol">✉️</span><h3>Üzenetek</h3><p>Kétirányú, célzott kapcsolattartás.</p><span class="status">Fejlesztés alatt</span></article>
+          <article class="module"><span class="symbol">📅</span><h3>Éves naptár</h3><p>Teljes nevelési év és események.</p><span class="status">Fejlesztés alatt</span></article>
+          <article class="module"><span class="symbol">👨‍👩‍👧</span><h3>Gyermekek és család</h3><p>Profilok és gondviselői kapcsolatok.</p><span class="status">Tervezett</span></article>
+          <article class="module"><span class="symbol">🗳️</span><h3>Szavazások</h3><p>Óvodai és szülői közösségi döntések.</p><span class="status">Tervezett</span></article>
+          <article class="module"><span class="symbol">📝</span><h3>Digitális beiratkozás</h3><p>Jelentkezések és dokumentumfolyamatok.</p><span class="status">Későbbi fázis</span></article>
+          <article class="module"><span class="symbol">🔔</span><h3>Értesítések</h3><p>Fontos hírek és eseményemlékeztetők.</p><span class="status">Fejlesztés alatt</span></article>
+          <article class="module"><span class="symbol">📁</span><h3>Dokumentumtár</h3><p>Szabályozott hozzáférésű fájlok.</p><span class="status">Tervezett</span></article>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="wrap how-grid">
+        <div class="how-copy"><span class="kicker">Egyszerű használat</span><h2>Az információ ott legyen, ahol szükség van rá.</h2><p>Az ÓvodaKom webes felülete mobilon és számítógépen is kényelmesen használható lesz. A jogosultságok határozzák meg, hogy ki melyik intézményi, csoportos vagy családi információhoz férhet hozzá.</p><a class="btn btn-primary" href="#kapcsolat">Tovább a bemutatóhoz →</a></div>
+        <div class="steps">
+          <article class="step"><span class="step-no">1</span><div><h3>Intézményi csatlakozás</h3><p>A felhasználó a megfelelő óvodához és szerepkörhöz kapcsolódik.</p></div></article>
+          <article class="step"><span class="step-no">2</span><div><h3>Személyre szabott áttekintés</h3><p>A felület a jogosultságoknak megfelelő közleményeket és programokat mutatja.</p></div></article>
+          <article class="step"><span class="step-no">3</span><div><h3>Kapcsolattartás és tervezés</h3><p>Az üzenetek, események és teendők egy közös rendszerben követhetők.</p></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="privacy" id="biztonsag">
+      <div class="wrap"><div class="privacy-card"><div class="privacy-icon">🛡️</div><div><h3>Adatvédelem és biztonság már a tervezésnél</h3><p>A fejlesztői bemutató kizárólag kitalált adatokat használ. A gyermekekhez kapcsolódó hozzáféréseket szerveroldali jogosultságokkal és intézményi elkülönítéssel tervezzük. Valódi adatokkal történő használat csak a szükséges jogi és biztonsági ellenőrzések után indulhat.</p></div></div></div>
+    </section>
+    <section class="cta" id="kapcsolat"><div class="wrap"><h2>Az ÓvodaKom épül.</h2><p>Ez az első nyilvános bemutatóoldal. A belépés, az intézményi funkciók és az adatkezeléssel járó modulok külön fejlesztési és ellenőrzési szakaszban készülnek el.</p><a class="btn" href="https://github.com/zsopro/Ovoda/tree/te_test_com" target="_blank" rel="noopener noreferrer">Fejlesztés követése a GitHubon ↗</a></div></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-row"><a class="brand" href="#home"><span class="brandmark" aria-hidden="true">O</span><span>ÓvodaKom</span></a><small>© 2026 ÓvodaKom · Bemutató verzió · Fiktív tartalom</small></div></footer>
+  <div class="notice" id="notice" role="status" aria-live="polite"></div>
+  <script>
+    const menuButton=document.getElementById('menuToggle');
+    const menu=document.getElementById('navlinks');
+    menuButton.addEventListener('click',()=>{const open=menu.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'Menü bezárása':'Menü megnyitása');menuButton.textContent=open?'✕':'☰';});
+    menu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{menu.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Menü megnyitása');menuButton.textContent='☰';}));
+  </script>
+</body>
+</html>
