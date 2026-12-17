@@ -1,5 +1,13 @@
 # ÓvodaKom – fejlesztési állapotjelentés
 
+FILE-ID: FILE-DOC-STATUS-001
+MOD-ID: MOD-M0-CORE
+PURPOSE: A ténylegesen implementált, ellenőrzött és hátralévő munkák elkülönítése.
+DEPENDS_ON: CI futások, fájl- és modulnyilvántartás
+USED_BY: projektgazda és fejlesztők
+ACCESS: fejlesztői dokumentáció
+DATA-CLASS: none
+
 Dátum: 2026-12-17 | Repository: zsopro/Ovoda | Ág: te_test_com
 
 ## Elkészült ebben a fejlesztési körben
@@ -10,25 +18,27 @@ Dátum: 2026-12-17 | Repository: zsopro/Ovoda | Ág: te_test_com
 - Idegen/inaktív tagság vagy inaktív intézmény esetén 403.
 - Middleware alias regisztrálva tenant néven.
 - Laravel session guard és Eloquent user provider konfigurálva.
-- SQLite memória-adatbázis beállítva a tesztekhez; PostgreSQL marad az alapértelmezett adatbázis.
-- 7 tenant middleware teszteset forrása elkészült.
+- SQLite tesztkapcsolat és hét tenant middleware teszteset forrása elkészült.
+- GitHub Actions CI workflow létrehozva a `te_test_com` ágon: Composer validálás/telepítés, SQLite adatbázis előkészítés, migráció és PHPUnit.
+- Fájlazonosítási szabvány létrehozva; a composer.json, .gitignore, SVG-tervek és README metaadatot kapott.
+- A központi fájl- és modulnyilvántartás, fájltérkép és függőségi térkép frissítve.
 
 ## Még nincs igazolva
-- Composer függőségek telepítése és Laravel boot.
-- Migrációk futtatása.
-- PHPUnit tesztek futtatása.
+- A GitHub Actions workflow tényleges futása és zöld eredménye.
+- Composer függőségek telepítése, Laravel boot, migrációk és PHPUnit tesztek sikeres futása.
 - Bejelentkezési/kijelentkezési folyamat és felület.
 - Teljes szerepkör-, csoport-, gyermek- és erőforrás-szintű jogosultsági motor.
 - Fiktív A/B intézmény seed és teljes cross-tenant integrációs teszt.
+- Fájlmetaadatok automatikus CI-validátora.
 - Frontend.
 
-Ezért a kód implementált, de futtatással még nem validált és nem éles használatra kész.
+Ezért a kód és a CI-konfiguráció létrehozott állapotú, de a tényleges futtatás és validáció még nem bizonyított; éles használatra nem kész.
 
 ## Következő lépések
-1. Laravel boot és függőségek ellenőrzése.
-2. Migrációk és jelenlegi tesztek futtatása.
+1. GitHub Actions első futásának ellenőrzése; hibák javítása a `te_test_com` ágon.
+2. FILE-ID/MOD-ID metaadat-ellenőrző hozzáadása a CI-hez.
 3. Hitelesítési folyamat befejezése.
 4. Teljes jogosultsági motor és A/B intézményes negatív tesztek.
 5. Csak ezek után üzleti adatot visszaadó API és frontend.
 
-A módosítások kizárólag a te_test_com ágra kerülnek; a main ágat nem módosítottuk.
+A módosítások kizárólag a `te_test_com` ágra kerülnek; a `main` ágat nem módosítottuk.
