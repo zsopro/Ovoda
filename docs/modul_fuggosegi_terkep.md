@@ -84,11 +84,11 @@ flowchart TD
 
 ## Webes első kiadás tervezett szakaszai
 
-A részletes, elfogadási feltételeket is tartalmazó ütemterv: [első működő weboldal fejlesztési terve](elso_mukodo_weboldal_fejlesztesi_terv.md).
+A részletes, elfogadási feltételeket is tartalmazó, gyermek- és családkezelést is magában foglaló M7-es ütemterv: [első működő weboldal fejlesztési terve](elso_mukodo_weboldal_fejlesztesi_terv.md).
 
-A tervezett sorrend: M0 alapok és CI → M1 reszponzív webes váz és menü → M2 felhasználói fiók/e-mail/tagság → M3 kommunikáció → M4 éves naptár → M5 értesítések → M6 intézményi kezelőfelület/audit → M7 teljes tesztelés és élesítés-előkészítés.
+A tervezett sorrend: M0 alapok és CI → M1 reszponzív webes váz és menü → M2 felhasználói fiók/e-mail/tagság → M3 kommunikáció → M4 éves naptár → M5 felhasználói profilok és gyermek-/családkezelés → M6 intézményi kezelőfelület, értesítések és audit → M7 teljes tesztelés és élesítés-előkészítés.
 
-Az első kiadás nem tartalmaz gyermekprofilokat, gyermekadat-rögzítést, gyermekek óvodai érkeztető/beléptető vagy jelenléti rendszerét.
+A gyermekprofilok és családi/gondviselői kapcsolatok a teljes terv M5 szakaszában szerepelnek; a gyermekek óvodai érkeztető/beléptető és jelenléti rendszere viszont nem része a jelenlegi célterjedelemnek.
 
 ## Következő fejlesztési kapuk
 
