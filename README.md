@@ -2,7 +2,11 @@
 
 <!-- FILE-ID: FILE-DOC-README-001 | MODULE: MOD-M0-CORE | PURPOSE: Repository entry point and documentation index | DEPENDS_ON: project documentation | USED_BY: developers and contributors | ACCESS: public-read | DATA-CLASS: none -->
 
-Több óvodát kiszolgáló, moduláris digitális kommunikációs és intézményi platform.\n\n**Nyilvános bemutatóoldal:** [ÓvodaKom weboldal](https://zsopro.github.io/Ovoda/) (GitHub Pages – a közzététel állapotát a Pages beállításai és futása határozzák meg).\n\nA bemutató kezdőoldal forrása a repository gyökerében található `index.html`; statikus HTML/CSS/JavaScript, bejelentkezést és éles adatkezelést nem végez.
+Több óvodát kiszolgáló, moduláris digitális kommunikációs és intézményi platform.
+
+**Nyilvános bemutatóoldal:** [ÓvodaKom weboldal](https://zsopro.github.io/Ovoda/) (GitHub Pages – a közzététel állapotát a Pages beállításai és futása határozzák meg).
+
+A bemutató kezdőoldal forrása a repository gyökerében található `index.html`; statikus HTML/CSS/JavaScript, bejelentkezést és éles adatkezelést nem végez.
 
 **Aktív fejlesztési ág:** `te_test_com`  
 **Első fejlesztési cél:** fiktív adatokkal működő prototípus és jogosultsági alapok.
@@ -21,7 +25,15 @@ Több óvodát kiszolgáló, moduláris digitális kommunikációs és intézmé
 - [Kezdőoldal UI-terv (SVG)](assets/ui/kezdooldal-attekintes.svg)
 - [Navigációs térkép (SVG)](assets/ui/navigacios-terkep.svg)
 
-## Technológiai alap\n- PHP 8.2+ és Laravel 12 backend.\n- PostgreSQL adatbázis.\n- HTML/CSS/JavaScript webes kliens; későbbi mobilkliens dokumentált API-n keresztül.\n- Első API ellenőrző végpont: `GET /api/health`.\n\nA backend telepítéséhez Composer és PostgreSQL szükséges. A tényleges telepítési és migrációs ellenőrzés még hátravan.\n\n## Alapelv
+## Technológiai alap
+- PHP 8.2+ és Laravel 12 backend.
+- PostgreSQL adatbázis.
+- HTML/CSS/JavaScript webes kliens; későbbi mobilkliens dokumentált API-n keresztül.
+- Első API ellenőrző végpont: `GET /api/health`.
+
+A backend telepítéséhez Composer és PostgreSQL szükséges. A tényleges telepítési és migrációs ellenőrzés még hátravan.
+
+## Alapelv
 Az első prototípus kizárólag fiktív tesztadatokat használ. Nem kezelünk valódi gyermekadatokat, egészségügyi adatokat, TAJ-számot vagy valódi családi elérhetőségeket. Éles óvodai használat csak a tényleges adatkezelési szerepek, szerződések, tájékoztatók és biztonsági feltételek rendezése után indulhat.
 
 ## Nyomon követhetőség
