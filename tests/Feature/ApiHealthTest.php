@@ -8,9 +8,9 @@
  * ACCESS: test-only
  * DATA-CLASS: none
  */
-namespace Tests\\Feature;
+namespace Tests\Feature;
 
-use Tests\\TestCase;
+use Tests\TestCase;
 
 class ApiHealthTest extends TestCase
 {
