@@ -77,3 +77,26 @@ flowchart TD
 Ha bármely modul új függőséget vezet be, a változtatást ebben a dokumentumban és a modul-/fájlazonosítási nyilvántartásban is rögzíteni kell. A PR/commit leírás nevezze meg az érintett MOD-ID-ket és FILE-ID-ket.
 
 **Állapot:** architekturális terv. A diagram nem bizonyítja, hogy a modulok már implementálva vannak.
+
+## 8. Első implementált kódszelet – 2026-12-17
+
+```mermaid
+flowchart TD
+  CLI[artisan] --> BOOT[Laravel bootstrap]
+  HTTP[public/index.php] --> BOOT
+  BOOT --> ROUTE[routes/api.php]
+  ROUTE --> HEALTH[GET /api/health]
+  MIG[tenant foundation migration] --> DB[(PostgreSQL)]
+  MODEL[Institution / Group / User models] --> MIG
+  TEST[ApiHealthTest] --> HEALTH
+```
+
+| Fájl / komponens | Közvetlen függőség | Fogyasztó / határ |
+|---|---|---|
+| Laravel bootstrap | composer autoload, app config | HTTP és CLI belépési pont |
+| API health route | Laravel routing | Csak szolgáltatásállapotot ad vissza; üzleti adatot nem |
+| Tenant foundation migration | PostgreSQL | Intézmény, felhasználó, tagság és csoport alapséma |
+| Eloquent modellek | Migráció által létrehozott táblák | Backend szolgáltatások |
+| API health feature teszt | Laravel test harness | CI / fejlesztői ellenőrzés |
+
+**Biztonsági korlát:** a jelenlegi adatmodell még nem valósít meg tenant middleware-t vagy erőforrásonkénti jogosultság-ellenőrzést. A következő M0 lépés az intézményi kontextus szerveroldali feloldása, majd a negatív tenant-izolációs tesztek. Ezt megelőzően gyermek-, üzenet- vagy dokumentumadatot kiszolgáló API nem kerülhet be.
