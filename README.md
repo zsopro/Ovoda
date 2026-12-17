@@ -2,7 +2,7 @@
 
 <!-- FILE-ID: FILE-DOC-README-001 | MODULE: MOD-M0-CORE | PURPOSE: Repository entry point and documentation index | DEPENDS_ON: project documentation | USED_BY: developers and contributors | ACCESS: public-read | DATA-CLASS: none -->
 
-Több óvodát kiszolgáló, moduláris digitális kommunikációs és intézményi platform.
+Több óvodát kiszolgáló, moduláris digitális kommunikációs és intézményi platform.\n\n**Nyilvános bemutatóoldal:** [ÓvodaKom weboldal](https://zsopro.github.io/Ovoda/) (GitHub Pages – a közzététel állapotát a Pages beállításai és futása határozzák meg).\n\nA bemutató kezdőoldal forrása a repository gyökerében található `index.html`; statikus HTML/CSS/JavaScript, bejelentkezést és éles adatkezelést nem végez.
 
 **Aktív fejlesztési ág:** `te_test_com`  
 **Első fejlesztési cél:** fiktív adatokkal működő prototípus és jogosultsági alapok.
