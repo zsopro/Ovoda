@@ -25,6 +25,13 @@ Dátum: 2026-12-17 | Repository: zsopro/Ovoda | Ág: te_test_com
 
 - Első működő webes kiadás szakaszterve elkészült és a fájlazonosító-nyilvántartásba bekerült.
 
+## Elkészült webes bemutató
+- A repository gyökerében létrejött az `index.html` reszponzív, önálló HTML/CSS/JavaScript bemutatóoldal.
+- Tartalmaz mobilmenüt, bemutatkozó részt, funkció- és moduláttekintést, adatvédelmi tájékoztatást és GitHub-hivatkozást.
+- A felület kizárólag bemutató; nem végez valódi bejelentkezést és nem kezel személyes adatot.
+- A README, a fájltérkép és a központi nyilvántartás frissült.
+- A GitHub Pages tényleges publikálási állapotát és az élő URL elérhetőségét külön ellenőrizni kell; a fájl GitHubra mentése önmagában még nem bizonyítja a webes közzétételt.
+
 ## Újonnan rögzített termékterjedelem
 - A teljes M7-es célverzió része a felhasználói profilok, gyermekprofilok és családi/gondviselői kapcsolatok kezelése (M5).
 - A gyermekek fizikai óvodai érkeztetése/beléptetése és jelenléti rendszere nem része ennek a terjedelemnek.
