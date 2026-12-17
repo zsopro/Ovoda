@@ -1,3 +1,4 @@
+<!-- FILE-ID: FILE-ASSET-HOME-001 | MODULE: MOD-M1-WEB | PURPOSE: Home dashboard UX concept | DEPENDS_ON: MOD-M1-WEB | USED_BY: docs/kezdooldal_es_navigacio.md | ACCESS: design-reference | DATA-CLASS: synthetic-only -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960">
 <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101a35"/><stop offset="1" stop-color="#1c2850"/></linearGradient><linearGradient id="hero" x2="1" y2="1"><stop stop-color="#6757d9"/><stop offset="1" stop-color="#287fa8"/></linearGradient><style>
 .t{font-family:Inter,Arial,sans-serif;fill:#f5f7ff}.muted{fill:#aab6d4;font-family:Inter,Arial,sans-serif}.card{fill:#202d50;stroke:#3a4b73;stroke-width:1.5}.small{font-size:16px}.body{font-size:20px}.head{font-size:28px;font-weight:700}.tag{font-size:14px;font-weight:600}
