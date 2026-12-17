@@ -2,7 +2,7 @@
 
 **Repository:** zsopro/Ovoda  
 **Kötelező ág:** te_test_com  
-**Verzió:** 1.0  
+**Verzió:** 1.1  
 **Dátum:** 2026-12-17
 
 ## 1. Cél
@@ -26,13 +26,13 @@ Az azonosító stabil: átnevezéskor vagy áthelyezéskor nem változik. Törö
 
 | Modulazonosító | Modul | Hatókör | Állapot |
 |---|---|---|---|
-| MOD-M0-CORE | Alaprendszer és adatmodell | Közös technikai alapok | Tervezett |
-| MOD-M0-TENANT | Intézményi elkülönítés | Tenant-határok és intézményi adatok | Tervezett |
-| MOD-M0-AUTH | Hitelesítés | Bejelentkezés, munkamenetek | Tervezett |
+| MOD-M0-CORE | Alaprendszer és adatmodell | Közös technikai alapok | Részben implementált |
+| MOD-M0-TENANT | Intézményi elkülönítés | Tenant-határok és intézményi adatok | Adatséma első része implementált; izolációs middleware még hiányzik |
+| MOD-M0-AUTH | Hitelesítés | Bejelentkezés, munkamenetek | User modell és tábla alapja implementált; login még hiányzik |
 | MOD-M0-AUTHZ | Jogosultsági motor | Szerepkörök, kapcsolatok, szabályok | Specifikált, implementálatlan |
 | MOD-M0-SEED | Fiktív tesztadatok | Seed és tesztadat-generálás | Tervezett |
 | MOD-M0-AUDIT | Auditnapló | Jogosultság- és adminműveletek | Tervezett |
-| MOD-M0-TEST | Biztonsági és integrációs tesztek | Tenant-izoláció, hozzáférések | Tervezett |
+| MOD-M0-TEST | Biztonsági és integrációs tesztek | Tenant-izoláció, hozzáférések | API health teszt implementálva; tenant tesztek még hiányoznak |
 | MOD-M1-WEB | Webes felület | Reszponzív felhasználói felület | Koncepció kész |
 | MOD-M1-ANDROID | Android-kliens | Mobilalkalmazás | Későbbi megvalósítás |
 | MOD-M2-MSG | Kommunikáció | Üzenetek, közlemények | Tervezett |
@@ -94,6 +94,29 @@ Javasolt TypeScript/JavaScript fejléc:
 | FILE-DOC-DEPENDENCY-001 | docs/modul_fuggosegi_terkep.md | MOD-M0-CORE | Létezik | Modulkapcsolatok és fejlesztési sorrend |
 | FILE-UI-HOME-SVG-001 | assets/ui/kezdooldal-attekintes.svg | MOD-M1-WEB | Létezik | Statikus kezdőoldal-koncepció; nem futtatható UI |
 | FILE-UI-NAV-SVG-001 | assets/ui/navigacios-terkep.svg | MOD-M1-WEB | Létezik | Navigációs térkép; nem működő router |
+
+
+## 6/A. Első M0 kódfájlok nyilvántartása – 2026-12-17
+
+| FILE-ID | Útvonal | Modul | Állapot | Függőségek / használók |
+|---|---|---|---|---|
+| FILE-BOOT-ARTISAN-001 | artisan | MOD-M0-CORE | Implementált, nem futtatott | Laravel CLI; FILE-BOOT-APP-001 |
+| FILE-BOOT-APP-001 | bootstrap/app.php | MOD-M0-CORE | Implementált, nem futtatott | Laravel bootstrap; API route regisztráció |
+| FILE-BOOT-PROVIDERS-001 | bootstrap/providers.php | MOD-M0-CORE | Implementált, nem futtatott | AppServiceProvider |
+| FILE-CORE-PROVIDER-001 | app/Providers/AppServiceProvider.php | MOD-M0-CORE | Implementált, üres alap | Laravel service container |
+| FILE-API-HEALTH-001 | routes/api.php | MOD-M0-CORE | Implementált, teszttel lefedett forrás | FILE-BOOT-APP-001; kliens/deployment health check |
+| FILE-HTTP-INDEX-001 | public/index.php | MOD-M0-CORE | Implementált, nem futtatott | Webszerver HTTP belépési pont |
+| FILE-CONFIG-ENV-001 | .env.example | MOD-M0-CORE | Implementált | Lokális/deployment konfigurációs minta; titok nélkül |
+| FILE-CONFIG-APP-001 | config/app.php | MOD-M0-CORE | Implementált | Laravel app konfiguráció |
+| FILE-CONFIG-DATABASE-001 | config/database.php | MOD-M0-CORE | Implementált | PostgreSQL kapcsolat |
+| FILE-DB-MIGRATION-TENANT-001 | database/migrations/2026_12_17_000001_create_institution_foundation_tables.php | MOD-M0-TENANT | Implementált, migráció nem futtatott | institutions, users, institution_user, groups |
+| FILE-MODEL-INSTITUTION-001 | app/Models/Institution.php | MOD-M0-TENANT | Implementált | Intézmény és tagságok/csoportok kapcsolata |
+| FILE-MODEL-GROUP-001 | app/Models/Group.php | MOD-M0-TENANT | Implementált | Intézményhez rendelt csoport |
+| FILE-MODEL-USER-001 | app/Models/User.php | MOD-M0-AUTH | Implementált | Hitelesíthető felhasználó és intézményi tagság |
+| FILE-TEST-CONFIG-001 | phpunit.xml | MOD-M0-TEST | Implementált | PHPUnit konfiguráció |
+| FILE-TEST-BASE-001 | tests/TestCase.php | MOD-M0-TEST | Implementált | Feature tesztek közös alapja |
+| FILE-TEST-API-HEALTH-001 | tests/Feature/ApiHealthTest.php | MOD-M0-TEST | Implementált, nem futtatott | FILE-API-HEALTH-001 |
+| FILE-CONFIG-GITIGNORE-001 | .gitignore | MOD-M0-CORE | Implementált | Kizárja a vendor, .env és generált fájlokat |
 
 ## 7. Fájl- és modulhasználati jogosultság
 - A repository-ban a fejlesztők módosíthatják a kódot, de az alkalmazás felhasználói nem kapnak közvetlen fájlhozzáférést.
