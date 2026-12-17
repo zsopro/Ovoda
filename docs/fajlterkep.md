@@ -23,6 +23,7 @@ Ovoda/
 ├── config/{app,auth,database}.php
 ├── database/migrations/2026_12_17_000001_create_institution_foundation_tables.php
 ├── docs/
+│   ├── elso_mukodo_weboldal_fejlesztesi_terv.md
 │   ├── file_azonosito_es_kapcsolati_szabvany.md
 │   ├── modul_es_fajl_nyilvantartas.md
 │   ├── fajlterkep.md, modul_fuggosegi_terkep.md
@@ -55,5 +56,7 @@ Ovoda/
 - Későbbi Android/iOS kliens dokumentált API-n keresztül.
 
 ## Kapcsolatok és szabályok
+
+Az első működő webes verzió szakaszait az [első weboldal fejlesztési terve](elso_mukodo_weboldal_fejlesztesi_terv.md) rögzíti.
 
 A fájlok egyedi FILE-ID-je, elsődleges MOD-ID-je, közvetlen DEPENDS_ON és USED_BY kapcsolata a [központi nyilvántartásban](modul_es_fajl_nyilvantartas.md) található. A teljes logikai kapcsolatot a [modulfüggőségi térkép](modul_fuggosegi_terkep.md) mutatja. Új fájl csak azonosítóval és kapcsolati metaadatokkal kerülhet be.
