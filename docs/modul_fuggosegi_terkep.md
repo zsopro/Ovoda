@@ -1,5 +1,13 @@
 # ÓvodaKom – modulfüggőségi térkép
 
+FILE-ID: FILE-DOC-DEPENDENCY-MAP-001
+MOD-ID: MOD-M0-CORE
+PURPOSE: A modulok és fájlok működési függőségeinek áttekintése.
+DEPENDS_ON: FILE-DOC-REGISTRY-001
+USED_BY: fejlesztők, architektúra- és biztonsági ellenőrzések
+ACCESS: fejlesztői dokumentáció
+DATA-CLASS: none
+
 Repository: zsopro/Ovoda | Ág: te_test_com | Dátum: 2026-12-17
 
 ## Kérésfeldolgozási sorrend
@@ -9,6 +17,52 @@ Repository: zsopro/Ovoda | Ág: te_test_com | Dátum: 2026-12-17
 4. Több aktív tagság esetén explicit intézményválasztás szükséges.
 5. Szerepkör, csoport és konkrét erőforrás kapcsolatának ellenőrzése.
 6. Csak engedélyezett adatok visszaadása; tiltott hozzáférés elutasítása.
+
+## Fő függőségi lánc
+```mermaid
+flowchart TD
+  ENV[.env.example] --> CFG[config/*]
+  COMP[composer.json] --> BOOT[bootstrap/app.php]
+  BOOT --> PROVIDERS[bootstrap/providers.php]
+  PROVIDERS --> SERVICE[AppServiceProvider]
+  SERVICE --> CTX[TenantContext]
+  BOOT --> API[routes/api.php]
+  BOOT --> MW[ResolveTenantContext]
+  AUTH[config/auth.php] --> USER[User model]
+  MIG[tenant migration] --> USER
+  MIG --> INST[Institution model]
+  MIG --> GROUP[Group model]
+  USER --> MW
+  INST --> CTX
+  CTX --> MW
+  MW --> TENANTAPI[Tenant-védett API route csoport]
+  API --> HEALTH[Public health endpoint]
+  TESTCFG[phpunit.xml] --> TESTS[Feature tests]
+  MIG --> TESTS
+  MW --> TESTS
+  CI[GitHub Actions] --> COMP
+  CI --> MIG
+  CI --> TESTS
+```
+
+## Fájlkapcsolatok és felelősség
+
+| Fájl | Tulajdonos modul | Mit ad? | Közvetlenül mire támaszkodik? |
+|---|---|---|---|
+| composer.json | MOD-M0-CORE | PHP/Laravel függőségek és tesztparancs | PHP 8.2+, Composer |
+| bootstrap/app.php | MOD-M0-CORE | Laravel app és tenant middleware alias | routes/api.php, middleware |
+| bootstrap/providers.php | MOD-M0-CORE | Service provider regisztráció | AppServiceProvider |
+| AppServiceProvider.php | MOD-M0-CORE | Scoped TenantContext | TenantContext |
+| config/auth.php | MOD-M0-AUTH | Session guard és User provider | User model |
+| config/database.php | MOD-M0-CORE | PostgreSQL/SQLite kapcsolat | .env.example |
+| tenant migration | MOD-M0-TENANT | institutions/users/membership/groups táblák | Laravel Schema |
+| User.php | MOD-M0-AUTH | Felhasználó és intézményi tagság reláció | tenant migration |
+| Institution.php / Group.php | MOD-M0-TENANT | Intézmény és csoport relációk | tenant migration |
+| TenantContext.php | MOD-M0-TENANT | Aktuális intézmény és szerepkör | Institution model |
+| ResolveTenantContext.php | MOD-M0-TENANT | Tagság alapján tenant kiválasztása | Auth, User, Institution, TenantContext |
+| routes/api.php | MOD-M0-CORE | API health route | Laravel Route |
+| tests/* | MOD-M0-TEST | Működés és tenant izoláció ellenőrzése | modellek, migration, middleware, API |
+| .github/workflows/ci.yml | MOD-M0-TEST | Automatikus build/migráció/teszt | Composer, PHP, SQLite, PHPUnit |
 
 ## Tenant-feloldás
 ```mermaid
@@ -28,24 +82,16 @@ flowchart TD
   CTX --> NEXT[Védett végpont]
 ```
 
-## Implementált fájlok szerepe
-| Fájl | Felelősség |
-|---|---|
-| config/auth.php | Laravel session guard és Eloquent user provider |
-| app/Support/TenantContext.php | Aktuális intézmény és tagsági szerepkör tárolása |
-| app/Http/Middleware/ResolveTenantContext.php | Aktív tagság ellenőrzése és tenant kiválasztása |
-| bootstrap/app.php | tenant middleware alias |
-| app/Providers/AppServiceProvider.php | Scoped TenantContext regisztráció |
-| tests/Feature/TenantContextMiddlewareTest.php | 7 pozitív/negatív teszteset |
-
 ## Következő fejlesztési kapuk
+
 | Sorrend | Munka | Kilépési feltétel |
 |---|---|---|
-| 1 | Laravel boot, migráció, jelenlegi tesztek | Minden teszt sikeres |
-| 2 | Bejelentkezés és kijelentkezés | Session auth működik |
-| 3 | Teljes jogosultsági motor | Szerepkör-, csoport- és erőforrás-tesztek zöldek |
-| 4 | Fiktív A/B intézmény seed | Cross-tenant hozzáférés tiltása bizonyított |
-| 5 | Üzleti API | Minden végpont tenant- és authorization-védett |
-| 6 | Webes felület | Szerepkör szerinti navigáció és hibakezelés működik |
+| 1 | GitHub Actions első futása, Laravel boot, migráció, jelenlegi tesztek | CI zöld és futási napló ellenőrizve |
+| 2 | Fájlmetaadat-ellenőrző | FILE-ID/MOD-ID létezés, egyediség és kapcsolatok validálva |
+| 3 | Bejelentkezés és kijelentkezés | Session auth működik |
+| 4 | Teljes jogosultsági motor | Szerepkör-, csoport- és erőforrás-tesztek zöldek |
+| 5 | Fiktív A/B intézmény seed | Cross-tenant hozzáférés tiltása bizonyított |
+| 6 | Üzleti API | Minden végpont tenant- és authorization-védett |
+| 7 | Webes felület | Szerepkör szerinti navigáció és hibakezelés működik |
 
-A middleware forrása elkészült, de futtatással még nincs validálva, és nem helyettesíti a teljes authorization motort.
+A middleware forrása elkészült, de futtatással még nincs validálva, és nem helyettesíti a teljes authorization motort. A fájlazonosítók és a közvetlen fájlkapcsolatok hiteles nyilvántartása a `modul_es_fajl_nyilvantartas.md`.
