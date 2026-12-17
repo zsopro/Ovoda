@@ -25,6 +25,11 @@ Dátum: 2026-12-17 | Repository: zsopro/Ovoda | Ág: te_test_com
 
 - Első működő webes kiadás szakaszterve elkészült és a fájlazonosító-nyilvántartásba bekerült.
 
+## Újonnan rögzített termékterjedelem
+- A teljes M7-es célverzió része a felhasználói profilok, gyermekprofilok és családi/gondviselői kapcsolatok kezelése (M5).
+- A gyermekek fizikai óvodai érkeztetése/beléptetése és jelenléti rendszere nem része ennek a terjedelemnek.
+- A részletes szakaszterv és az azonosítók a központi nyilvántartásba bekerültek.
+
 ## Még nincs igazolva
 - A GitHub Actions workflow tényleges futása és zöld eredménye.
 - Composer függőségek telepítése, Laravel boot, migrációk és PHPUnit tesztek sikeres futása.
