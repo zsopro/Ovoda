@@ -78,3 +78,49 @@ Ovoda/
 - A seed adatok kizárólag fiktívek.
 - Titkok, jelszavak, tokenek és valódi személyes adatok nem kerülhetnek a Git repóba.
 - Új fájl vagy függőség hozzáadásakor frissíteni kell a modul- és fájlnyilvántartást, valamint a függőségi térképet.
+
+
+## Ténylegesen létrehozott M0 fájlok – 2026-12-17
+
+A következő útvonalak már léteznek a `te_test_com` ágon. Az „implementált” forrásfájl nem jelenti automatikusan azt, hogy a függőségek telepítve vannak vagy a teszt lefutott.
+
+```text
+Ovoda/
+├── composer.json
+├── .env.example
+├── .gitignore
+├── artisan
+├── bootstrap/
+│   ├── app.php
+│   └── providers.php
+├── config/
+│   ├── app.php
+│   └── database.php
+├── public/
+│   └── index.php
+├── routes/
+│   └── api.php
+├── app/
+│   ├── Models/
+│   │   ├── Group.php
+│   │   ├── Institution.php
+│   │   └── User.php
+│   └── Providers/
+│       └── AppServiceProvider.php
+├── database/
+│   └── migrations/
+│       └── 2026_12_17_000001_create_institution_foundation_tables.php
+├── tests/
+│   ├── TestCase.php
+│   └── Feature/
+│       └── ApiHealthTest.php
+└── phpunit.xml
+```
+
+### Első adatkapcsolatok
+- `institutions`: intézményi tenantok.
+- `users`: platform-felhasználók.
+- `institution_user`: felhasználó és intézmény kapcsolata, intézményenkénti szerepkörrel és státusszal.
+- `groups`: kötelező `institution_id` kapcsolattal rendelkező csoportok.
+
+A tenant-szűrési middleware, a tényleges hitelesítés és a jogosultsági szabályok még nem készültek el; addig üzleti adatot visszaadó végpontot nem szabad nyitni.
