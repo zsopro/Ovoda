@@ -2,7 +2,7 @@
 
 FILE-ID: FILE-DOC-WEB-ROADMAP-001
 MOD-ID: MOD-M0-CORE
-PURPOSE: A megbeszélt, gyermekadatokat nem kezelő első webes verzió megvalósítási szakaszainak és elfogadási feltételeinek rögzítése.
+PURPOSE: Az ÓvodaKom kommunikációs, naptári, felhasználói, gyermek- és családi funkciókat tartalmazó webes verziójának szakaszolt megvalósítási terve.
 DEPENDS_ON: FILE-DOC-PROJECT-001, FILE-DOC-NAV-CONCEPT-001, FILE-DOC-REGISTRY-001, MOD-M0-TENANT
 USED_BY: MOD-M0-CORE, MOD-M0-AUTH, MOD-M0-AUTHZ, MOD-M1-WEB, MOD-M2-MSG, MOD-M2-CAL, MOD-M2-NOTIFY
 ACCESS: fejlesztői dokumentáció
@@ -13,7 +13,9 @@ Fejlesztési ág: te_test_com
 Dátum: 2026-12-17
 Állapot: tervezett megvalósítási sorrend
 
-## 1. A cél – mit tudjon az első használható verzió?
+## 1. A cél – mit tudjon az első használható verzió, és mi a teljes M7-es cél?
+
+A fejlesztés két egymásra épülő kiadási szintet tartalmaz. Az első használható kiadás a webes alapokat, fiókokat, intézményi kommunikációt és éves naptárat adja. A teljes, M7-ig tartó cél ezen felül tartalmazza a felhasználói profilokat, a gyermekprofilokat és a családi/gondviselői kapcsolatokat is. Ezeket nem hagyjuk ki: a biztonságos alapok után, külön fejlesztési szakaszban építjük meg.
 
 Az első ÓvodaKom webes változat egy reszponzív, telefonon és számítógépen is használható intézményi kommunikációs felület legyen. Az óvoda és a hozzá tartozó felhasználók biztonságosan tudjanak közleményeket, üzeneteket és éves naptári eseményeket kezelni.
 
@@ -27,10 +29,10 @@ Az első ÓvodaKom webes változat egy reszponzív, telefonon és számítógép
 - Alapvető értesítések a fontos közleményekről és naptári eseményekről.
 - Mobilra optimalizált felület, hibajelzések és alapvető akadálymentesség.
 
-### Tudatosan nem része az első verziónak
-- Gyermekek adatainak rögzítése, gyermekprofilok és gyermekhez rendelt családi kapcsolatok.
+### Nem része az első kiadásnak, de része a teljes M7-es célverziónak
+- Gyermekek adatainak rögzítése, gyermekprofilok és gyermekhez rendelt családi/gondviselői kapcsolatok. Ezek az M5 szakaszban készülnek, nem az első kiadásban.
 - Gyermekek óvodai érkeztető/beléptető rendszere, jelenléti nyilvántartása vagy automatikus átadás-átvételi napló.
-- Egészségügyi adatok, TAJ-számok, érzékeny dokumentumok.
+- Egészségügyi adatok, TAJ-számok és különleges érzékeny adatok – ezek nem tartoznak a jelenlegi célba.
 - Díjbeszedés, étkezésrendelés, beiratkozási ügyintézés és egyéb későbbi adminisztráció.
 - Natív Android/iOS alkalmazás; az első körben reszponzív weboldal készül.
 
@@ -87,22 +89,27 @@ Fontos különbség: a weboldal felhasználóinak bejelentkezése szükséges a 
 - Naptári események megjelenítése a kezdőoldali áttekintőn.
 **Elfogadási feltétel:** az események helyes időzónával jelennek meg, csak jogosult szerepkör módosíthatja őket, és a célközönség megfelelően szűrhető.
 
-### M5 – Értesítések
-**Cél:** a felhasználók időben értesüljenek a fontos változásokról.
-- Alkalmazáson belüli értesítési lista.
-- E-mail értesítés új közleményről és fontos naptári változásról.
-- Felhasználói értesítési beállítások.
-- Ismételt vagy felesleges értesítések korlátozása.
-**Elfogadási feltétel:** csak jogosult címzett kap értesítést; az értesítési események naplózhatók; a felhasználó beállításai érvényesülnek.
+### M5 – Felhasználói profilok, gyermekprofilok és családi kapcsolatok
+**Cél:** a kommunikációs és naptári alapokra építve az intézmény kezelhesse a gyermekekhez és családokhoz tartozó alapvető, szükséges adatokat.
+- Felhasználói profil: név, e-mail-cím, elérhetőségi és értesítési beállítások.
+- Gyermekprofil: kizárólag a működéshez szükséges alapadatok, például név, intézmény és csoport.
+- Családi/gondviselői kapcsolatok: egy gyermekhez több jogosult gondviselő kapcsolható, és egy gondviselő több gyermekhez is tartozhat.
+- Meghívás és jóváhagyás a gondviselői fiók összekapcsolásához; a kapcsolatot nem pusztán a kliensoldal állítja be.
+- Jogosultsági szintek: ki láthatja és módosíthatja az adott gyermek adatait, illetve ki kapja a közleményeket.
+- Csoportba sorolás, áthelyezés és a kapcsolatok változásának naplózása.
+- Tesztelés kizárólag kitalált gyermek- és családi adatokkal.
+- Egészségügyi adat, TAJ-szám, gyermekbeléptetés és jelenléti/érkeztetési funkció nem része ennek a szakasznak.
+**Elfogadási feltétel:** csak ellenőrzött gondviselői kapcsolat és megfelelő intézményi szerepkör ad hozzáférést; intézmények és családok adatai között nincs jogosulatlan átjárás; minden érzékeny művelet auditált.
 
-### M6 – Intézményi kezelőfelület és audit
-**Cél:** az óvodavezető önállóan kezelhesse a saját intézményi működéshez szükséges beállításokat.
+### M6 – Intézményi kezelőfelület, értesítések és audit
+**Cél:** az óvodavezető és a kijelölt dolgozók a saját intézményük feladatait kezelhessék.
 - Intézményi profil és alapadatok.
 - Felhasználói meghívók, tagságok és szerepkörök kezelése.
-- Közlemények és naptári események adminisztrációja.
-- Fontos adminisztratív műveletek naplózása.
-- Platformadminisztráció elkülönítése az intézményi tartalmaktól.
-**Elfogadási feltétel:** az intézményvezető csak a saját intézményét kezelheti; a platformadmin nem kap automatikus hozzáférést privát tartalmakhoz.
+- Közlemények, naptári események, csoportok és családi kapcsolatok adminisztrációja a jogosultságok szerint.
+- Alkalmazáson belüli és e-mail értesítések, felhasználói beállításokkal.
+- Fontos adminisztratív műveletek és hozzáférés-változások naplózása.
+- Platformadminisztráció elkülönítése az intézményi és privát tartalmaktól.
+**Elfogadási feltétel:** az intézményvezető csak a saját intézményét kezelheti; a dolgozók csak a rájuk bízott adatokat érhetik el; a platformadmin nem kap automatikus hozzáférést privát tartalmakhoz.
 
 ### M7 – Teljes körű tesztelés, adatvédelem és élesítésre előkészítés
 **Cél:** a weboldal stabil, biztonságos és éles környezetbe telepíthető legyen.
@@ -125,7 +132,9 @@ Fontos különbség: a weboldal felhasználóinak bejelentkezése szükséges a 
 | Felhasználók | Meghívások, szerepkörök – vezetői jogosultsággal |
 | Értesítések | Alkalmazáson belüli és e-mail értesítések |
 | Dokumentumtár | Első körben kikapcsolt vagy „később érkezik” |
-| Beiratkozás / Gyermekek / Jelenlét | Nem része az első verziónak; nem építjük meg most |
+| Felhasználói profilok | M2-ben alap, M5-ben kibővített profilkezelés |
+| Gyermekek / Családok | M5-ben készül el, megfelelő gondviselői jogosultságokkal |
+| Beiratkozás / Jelenlét / gyermekbeléptetés | Nem része a jelenlegi M7-es célterjedelemnek |
 
 ## 4. Fejlesztési és dokumentációs szabályok
 
@@ -144,6 +153,8 @@ Fontos különbség: a weboldal felhasználóinak bejelentkezése szükséges a 
 4. M2 fiók, e-mail-megerősítés, intézményi tagság és szerepkörök.
 5. M3 közlemények/kommunikáció.
 6. M4 éves naptár.
-7. M5 értesítések, M6 intézményi kezelőfelület, majd M7 teljes ellenőrzés és élesítési előkészítés.
+7. M5 felhasználói profilok, gyermekprofilok és családi/gondviselői kapcsolatok.
+8. M6 intézményi kezelőfelület, értesítések és audit.
+9. M7 teljes körű tesztelés, adatvédelmi ellenőrzés és élesítés-előkészítés.
 
-Ez a terv az első kommunikációs és naptárközpontú webes verzióra vonatkozik. A gyermekadat-kezelés és a gyermekek óvodai beléptetése külön, későbbi döntést és külön fejlesztési tervet igényel.
+A teljes terv M7-ig tart, és magában foglalja a felhasználói profilokat, a gyermekprofilokat és a családi/gondviselői kapcsolatokat. A gyermekek fizikai óvodai beléptetése, érkeztetése és jelenléti rendszere ettől különálló funkció, és jelenleg nem része a vállalt terjedelemnek.
