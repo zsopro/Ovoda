@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<defs><style>.t{font-family:Inter,Arial,sans-serif;fill:#f4f6ff}.m{font-family:Inter,Arial,sans-serif;fill:#b7c3df}.node{fill:#202d50;stroke:#5c70a5;stroke-width:2}.sub{font-size:17px}.hd{font-size:23px;font-weight:700}.arr{stroke:#8da7e9;stroke-width:3;fill:none;marker-end:url(#a)}</style><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6" fill="#8da7e9"/></marker></defs>
+<rect width="1440" height="900" fill="#111a34"/><text x="64" y="70" class="t" font-size="36" font-weight="700">ÓvodaKom · Oldaltérkép és navigáció</text><text x="64" y="108" class="m sub">A kezdőoldalról a fő modulokba · szerepkör és intézményi jogosultság szerint</text>
+<rect x="520" y="150" width="400" height="90" rx="18" class="node"/><text x="720" y="187" text-anchor="middle" class="t hd">Belépés / munkamenet</text><text x="720" y="216" text-anchor="middle" class="m sub">Hitelesítés · intézményhez rendelés</text>
+<path d="M720 240V290" class="arr"/><rect x="520" y="300" width="400" height="96" rx="18" fill="#394b80" stroke="#8ea4ec" stroke-width="2"/><text x="720" y="340" text-anchor="middle" class="t hd">Kezdőoldal / Áttekintés</text><text x="720" y="370" text-anchor="middle" class="m sub">Saját szerepkörhöz tartozó összefoglaló</text>
+<path d="M720 396V438H220V490M720 438V490M720 438H1220V490" class="arr"/>
+<g><rect x="70" y="500" width="300" height="110" rx="16" class="node"/><text x="220" y="542" text-anchor="middle" class="t hd">Kommunikáció</text><text x="220" y="575" text-anchor="middle" class="m sub">Üzenetek · közlemények</text>
+<rect x="570" y="500" width="300" height="110" rx="16" class="node"/><text x="720" y="542" text-anchor="middle" class="t hd">Éves programnaptár</text><text x="720" y="575" text-anchor="middle" class="m sub">Év · hónap · csoport · esemény</text>
+<rect x="1070" y="500" width="300" height="110" rx="16" class="node"/><text x="1220" y="542" text-anchor="middle" class="t hd">Gyermekek / család</text><text x="1220" y="575" text-anchor="middle" class="m sub">Csak engedélyezett kapcsolatok</text></g>
+<path d="M220 610V670H220V690M720 610V670H720V690M1220 610V670H1220V690" class="arr"/>
+<g><rect x="70" y="700" width="300" height="110" rx="16" class="node"/><text x="220" y="742" text-anchor="middle" class="t hd">Értesítések</text><text x="220" y="775" text-anchor="middle" class="m sub">Push · emlékeztetők</text>
+<rect x="570" y="700" width="300" height="110" rx="16" class="node"/><text x="720" y="742" text-anchor="middle" class="t hd">Szavazások / SZMK</text><text x="720" y="775" text-anchor="middle" class="m sub">Célzott részvétel</text>
+<rect x="1070" y="700" width="300" height="110" rx="16" class="node"/><text x="1220" y="742" text-anchor="middle" class="t hd">Beiratkozás / iratok</text><text x="1220" y="775" text-anchor="middle" class="m sub">Külön folyamat és hozzáférés</text></g>
+<text x="720" y="860" text-anchor="middle" class="m sub">Minden oldal ugyanazt a szerveroldali jogosultsági motort használja · a menü csak az engedélyezett funkciókat mutatja</text>
+</svg>
