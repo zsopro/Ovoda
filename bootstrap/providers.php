@@ -9,5 +9,5 @@
  * DATA-CLASS: none
  */
 return [
-    App\\Providers\\AppServiceProvider::class,
+    App\Providers\AppServiceProvider::class,
 ];
