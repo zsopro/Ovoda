@@ -11,6 +11,7 @@ DATA-CLASS: none
 ## Jelenlegi tényleges szerkezet a te_test_com ágon
 ```text
 Ovoda/
+├── index.html                         # GitHub Pages nyilvános bemutatóoldal
 ├── .github/workflows/ci.yml
 ├── .env.example, .gitignore, README.md, composer.json, artisan, phpunit.xml
 ├── app/
@@ -47,6 +48,10 @@ Ovoda/
 | Jogosultság | MOD-M0-AUTHZ | jogosultsagi_matrix.md; teljes motor későbbi |
 | Tesztelés és CI | MOD-M0-TEST | phpunit.xml, tests/*, .github/workflows/ci.yml |
 | Web UX koncepció | MOD-M1-WEB | assets/ui/*.svg, kezdooldal_es_navigacio.md |
+
+## Elkészült statikus webes belépő
+
+A repository gyökerében található `index.html` egy reszponzív, mobilon és asztali böngészőben használható nyilvános bemutatóoldal. A fájl önálló HTML/CSS/JavaScript, külső buildlépés nélkül. A navigációs hivatkozások a bemutatóoldal szekcióira vezetnek. Nem tartalmaz valódi bejelentkezést, adatbázis-kapcsolatot vagy éles felhasználói funkciót.
 
 ## Tervezett, még nem implementált modulok
 - Reszponzív webes frontend és szerepkör szerinti munkafelületek.
