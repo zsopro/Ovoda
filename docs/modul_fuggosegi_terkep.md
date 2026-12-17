@@ -82,6 +82,14 @@ flowchart TD
   CTX --> NEXT[Védett végpont]
 ```
 
+## Webes első kiadás tervezett szakaszai
+
+A részletes, elfogadási feltételeket is tartalmazó ütemterv: [első működő weboldal fejlesztési terve](elso_mukodo_weboldal_fejlesztesi_terv.md).
+
+A tervezett sorrend: M0 alapok és CI → M1 reszponzív webes váz és menü → M2 felhasználói fiók/e-mail/tagság → M3 kommunikáció → M4 éves naptár → M5 értesítések → M6 intézményi kezelőfelület/audit → M7 teljes tesztelés és élesítés-előkészítés.
+
+Az első kiadás nem tartalmaz gyermekprofilokat, gyermekadat-rögzítést, gyermekek óvodai érkeztető/beléptető vagy jelenléti rendszerét.
+
 ## Következő fejlesztési kapuk
 
 | Sorrend | Munka | Kilépési feltétel |
