@@ -1,25 +1,50 @@
 # ÓvodaKom – fájltérkép
 
+FILE-ID: FILE-DOC-FILEMAP-001
+MOD-ID: MOD-M0-CORE
+PURPOSE: A repository fájljainak és mappáinak gyors, azonosító-alapú áttekintése.
+DEPENDS_ON: FILE-DOC-REGISTRY-001
+USED_BY: fejlesztők és modulfelelősök
+ACCESS: fejlesztői dokumentáció
+DATA-CLASS: none
+
 ## Jelenlegi tényleges szerkezet a te_test_com ágon
 ```text
 Ovoda/
-├── composer.json, .env.example, .gitignore, artisan
-├── bootstrap/ (app.php, providers.php)
-├── config/ (app.php, auth.php, database.php)
+├── .github/workflows/ci.yml
+├── .env.example, .gitignore, README.md, composer.json, artisan, phpunit.xml
+├── app/
+│   ├── Http/Middleware/ResolveTenantContext.php
+│   ├── Models/{User,Institution,Group}.php
+│   ├── Providers/AppServiceProvider.php
+│   └── Support/TenantContext.php
+├── assets/ui/{kezdooldal-attekintes,navigacios-terkep}.svg
+├── bootstrap/{app,providers}.php
+├── config/{app,auth,database}.php
+├── database/migrations/2026_12_17_000001_create_institution_foundation_tables.php
+├── docs/
+│   ├── file_azonosito_es_kapcsolati_szabvany.md
+│   ├── modul_es_fajl_nyilvantartas.md
+│   ├── fajlterkep.md, modul_fuggosegi_terkep.md
+│   ├── fejlesztesi_allapotjelentes_2026-12-17.md
+│   └── projektleiras.md, tovabbi_fejlesztesek.md, jogosultsagi_matrix.md, kezdooldal_es_navigacio.md
 ├── public/index.php
 ├── routes/api.php
-├── app/Http/Middleware/ResolveTenantContext.php
-├── app/Models/ (User.php, Institution.php, Group.php)
-├── app/Providers/AppServiceProvider.php
-├── app/Support/TenantContext.php
-├── database/migrations/2026_12_17_000001_create_institution_foundation_tables.php
-├── tests/TestCase.php
-├── tests/Feature/ (ApiHealthTest.php, TenantContextMiddlewareTest.php)
-├── docs/ (projektleiras, fajlterkep, tovabbi_fejlesztesek, jogosultsagi_matrix,
-│          kezdooldal_es_navigacio, fejlesztesi_allapotjelentes, modul_es_fajl_nyilvantartas,
-│          modul_fuggosegi_terkep)
-└── assets/ui/ (kezdooldal-attekintes.svg, navigacios-terkep.svg)
+└── tests/
+    ├── TestCase.php
+    └── Feature/{ApiHealthTest,TenantContextMiddlewareTest}.php
 ```
+
+## Gyors tulajdonosi áttekintés
+
+| Terület | Tulajdonos MOD-ID | Elsődleges fájlok |
+|---|---|---|
+| Alaprendszer és konfiguráció | MOD-M0-CORE | composer.json, bootstrap/*, config/*, artisan, public/index.php |
+| Tenant / intézményi elkülönítés | MOD-M0-TENANT | Institution.php, Group.php, TenantContext.php, ResolveTenantContext.php, tenant migration |
+| Hitelesítés | MOD-M0-AUTH | User.php, config/auth.php |
+| Jogosultság | MOD-M0-AUTHZ | jogosultsagi_matrix.md; teljes motor későbbi |
+| Tesztelés és CI | MOD-M0-TEST | phpunit.xml, tests/*, .github/workflows/ci.yml |
+| Web UX koncepció | MOD-M1-WEB | assets/ui/*.svg, kezdooldal_es_navigacio.md |
 
 ## Tervezett, még nem implementált modulok
 - Reszponzív webes frontend és szerepkör szerinti munkafelületek.
@@ -29,11 +54,6 @@ Ovoda/
 - Digitális beiratkozás és dokumentumtár.
 - Későbbi Android/iOS kliens dokumentált API-n keresztül.
 
-## Biztonsági és validációs szabályok
-- Minden forrásfájl stabil FILE-ID-t, minden modul MOD-ID-t kap.
-- Az intézményhez kötött rekordoknál kötelező a tenant kapcsolat.
-- A kliensek csak a backend API-t használhatják, adatbázishoz közvetlenül nem csatlakozhatnak.
-- A tenant-kontextust a backend oldja fel a hitelesített felhasználó aktív tagságából.
-- A kliens intézményazonosítója csak választási szándék; tagságellenőrzés nélkül nem ad hozzáférést.
-- A tesztadatok kizárólag fiktívek; titkok és valós személyes adatok nem kerülhetnek a repóba.
-- A Composer telepítés, Laravel boot, migráció és PHPUnit futtatás még nincs igazolva.
+## Kapcsolatok és szabályok
+
+A fájlok egyedi FILE-ID-je, elsődleges MOD-ID-je, közvetlen DEPENDS_ON és USED_BY kapcsolata a [központi nyilvántartásban](modul_es_fajl_nyilvantartas.md) található. A teljes logikai kapcsolatot a [modulfüggőségi térkép](modul_fuggosegi_terkep.md) mutatja. Új fájl csak azonosítóval és kapcsolati metaadatokkal kerülhet be.
