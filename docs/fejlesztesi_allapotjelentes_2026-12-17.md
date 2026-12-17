@@ -3,11 +3,11 @@
 **Jelentés dátuma:** 2026-12-17  
 **Vizsgált repository:** `zsopro/Ovoda`  
 **Vizsgált ág:** `te_test_com`  
-**Állapot:** előkészítési és UX-koncepció fázis
+**Állapot:** M0 első kódszelete létrehozva; futtatási ellenőrzésre vár
 
 ## 1. Vezetői összefoglaló
 
-A projekt célja egy központi szerveren futó, több óvodát kiszolgáló, webes és később Androidon is használható platform. A jelenlegi GitHub-állapot alapján az alapötlet, a fő modulok, a jogosultsági elvek és a navigációs koncepció dokumentálva vannak. A tényleges alkalmazásimplementáció még nem kezdődött el, vagy legalábbis nem található a vizsgált ágon.
+A projekt célja egy központi szerveren futó, több óvodát kiszolgáló, webes és később Androidon is használható platform. A jelenlegi GitHub-állapot alapján az alapötlet, a fő modulok, a jogosultsági elvek és a navigációs koncepció dokumentálva vannak. A tényleges implementáció első kódszelete már megtalálható a vizsgált ágon: Laravel 12 projektindító, PostgreSQL-konfiguráció, intézményi alapséma, Eloquent modellek és health endpoint. A függőségek telepítése, migráció futtatása és tesztfuttatás még nincs igazolva.
 
 ## 2. Ellenőrzött, már meglévő elemek
 
@@ -22,7 +22,7 @@ A projekt célja egy központi szerveren futó, több óvodát kiszolgáló, web
 | UX/navigációs leírás | Kész dokumentáció | Szerepkörök és oldalak leírása |
 | README | Frissítve | A dokumentumokra és tervekre mutató hivatkozások |
 
-## 3. Még el nem készült fejlesztési elemek
+## 3. Már létrehozott M0 kódelemek\n\n- Laravel 12 / PHP 8.2 projektindító és HTTP/CLI belépési pont.\n- PostgreSQL alapértelmezett adatbázis-konfiguráció.\n- Intézmények, felhasználók, intézményi tagságok és csoportok migrációs sémája.\n- Institution, Group és User Eloquent modellek.\n- Nem érzékeny `GET /api/health` API végpont.\n- PHPUnit feature teszt a health végponthoz.\n\nEzek forráskódként kerültek fel a GitHubra, de a futtatásuk és a tesztek sikeressége még nincs igazolva.\n\n## 4. Még el nem készült fejlesztési elemek
 
 A vizsgált ágban nem találtam implementált alkalmazáskódot vagy futtatható rendszert az alábbiakhoz:
 
@@ -38,7 +38,7 @@ A vizsgált ágban nem találtam implementált alkalmazáskódot vagy futtathat�
 
 Ezért jelenleg nincs olyan működő prototípus, amelyet böngészőben vagy Androidon tesztelni lehetne.
 
-## 4. Rögzített termék- és adatkezelési alapelvek
+## 5. Rögzített termék- és adatkezelési alapelvek
 
 1. Központi, többintézményes szolgáltatás.
 2. Kizárólag fiktív adatok az első fejlesztési és tesztelési szakaszban.
@@ -49,7 +49,7 @@ Ezért jelenleg nincs olyan működő prototípus, amelyet böngészőben vagy A
 7. A jogosultságokat minden védett műveletnél a szerver ellenőrzi; a menüpontok elrejtése nem elegendő.
 8. A platformadminisztrátor nem kap automatikus tartalmi hozzáférést a gyermekek és szülők adataihoz.
 
-## 5. Tervezett teljes termékmodulok
+## 6. Tervezett teljes termékmodulok
 
 - intézmény- és csoportkezelés;
 - felhasználók, gondviselők és jogosultságok;
@@ -62,7 +62,7 @@ Ezért jelenleg nincs olyan működő prototípus, amelyet böngészőben vagy A
 
 Ezek a projektterv részei, nem elkészült funkciók. A digitális beiratkozás és bármely valós gyermekadatot érintő funkció külön adatvédelmi és jogi előkészítést igényel az éles pilot előtt.
 
-## 6. Javasolt következő fejlesztési sorrend
+## 7. Javasolt következő fejlesztési sorrend
 
 ### M0 – Működő technikai alap
 1. Frontend és backend projektváz létrehozása.
@@ -85,7 +85,7 @@ Ezek a projektterv részei, nem elkészült funkciók. A digitális beiratkozás
 
 A szavazások, digitális beiratkozás és dokumentumtár ezután következhetnek.
 
-## 7. Elfogadási feltételek az első működő prototípushoz
+## 8. Elfogadási feltételek az első működő prototípushoz
 
 - A és B óvoda tesztadatai között nincs jogosulatlan átjárás.
 - A szülő kizárólag a hozzá rendelt gyermeket vagy gyermekeket látja.
@@ -95,8 +95,9 @@ A szavazások, digitális beiratkozás és dokumentumtár ezután következhetne
 - A jogosultságmegtagadás és a jogosultságváltozás naplózható.
 - Minden tesztadat egyértelműen fiktív.
 
-## 8. GitHub-állapot és korlátozások
+## 9. GitHub-állapot és korlátozások
 
 A vizsgálat a `te_test_com` ágra korlátozódott. A repository alapértelmezett ága `main`, de ez a munkafolyamat nem módosította. A jelentés a GitHubon látható fájlok és commitok állapotát tükrözi; helyi, fel nem töltött munkáról nem állít semmit.
 
 **Összegzés:** a specifikációs és tervezési alapok elkészültek. A következő valódi mérföldkő nem újabb dokumentum, hanem az első futtatható M0 prototípus és annak automatizált jogosultsági tesztje.
+\n\n## 10. Következő konkrét munkák\n\n1. Laravel függőségek telepítése és a projekt tényleges bootolásának ellenőrzése.\n2. Migráció futtatása PostgreSQL-en.\n3. Tenant-kontextus middleware és intézményi tagság ellenőrzése.\n4. Két fiktív intézmény seedelése.\n5. Negatív tesztek: A intézmény felhasználója nem olvashatja B intézmény adatait.\n\nA `main` ág változatlan; minden felsorolt módosítás a `te_test_com` ágon készült.\n
