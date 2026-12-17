@@ -1,3 +1,11 @@
+# FILE-ID: FILE-GITIGNORE-001
+# MODULE: MOD-M0-CORE
+# PURPOSE: Exclude secrets, dependencies, caches and generated build artifacts from version control.
+# DEPENDS_ON: Git repository configuration
+# USED_BY: all modules and contributors
+# ACCESS: repository-configuration
+# DATA-CLASS: none
+
 /vendor
 /.env
 /.env.*
