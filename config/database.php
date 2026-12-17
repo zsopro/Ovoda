@@ -2,7 +2,7 @@
 /**
  * FILE-ID: FILE-CONFIG-DATABASE-001
  * MODULE: MOD-M0-CORE
- * PURPOSE: Central database connection configuration, PostgreSQL by default.
+ * PURPOSE: Central database connection configuration, PostgreSQL by default and SQLite for isolated tests.
  * DEPENDS_ON: FILE-CONFIG-ENV-001
  * USED_BY: Laravel database manager and migrations
  * ACCESS: backend-internal
@@ -11,6 +11,16 @@
 return [
     'default' => env('DB_CONNECTION', 'pgsql'),
     'connections' => [
+        'sqlite' => [
+            'driver' => 'sqlite',
+            'url' => env('DATABASE_URL'),
+            'database' => env('DB_DATABASE', database_path('database.sqlite')),
+            'prefix' => '',
+            'foreign_key_constraints' => env('DB_FOREIGN_KEYS', true),
+            'busy_timeout' => null,
+            'journal_mode' => null,
+            'synchronous' => null,
+        ],
         'pgsql' => [
             'driver' => 'pgsql',
             'url' => env('DATABASE_URL'),
