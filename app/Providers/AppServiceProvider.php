@@ -8,9 +8,9 @@
  * ACCESS: backend-internal
  * DATA-CLASS: none
  */
-namespace App\\Providers;
+namespace App\Providers;
 
-use Illuminate\\Support\\ServiceProvider;
+use Illuminate\Support\ServiceProvider;
 
 class AppServiceProvider extends ServiceProvider
 {
