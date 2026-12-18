@@ -80,3 +80,24 @@ A módosítások kizárólag a `te_test_com` ágra kerülnek; a `main` ágat nem
 - A korábbi Laravel CI/migrációs hiba javítása és zöld CI-futása továbbra is külön blokkoló feladat.
 
 Részletes követelmények: `docs/modul_naptar_ertesites_szavazas.md`. A bemutató fájljai és helyi tárolási korlátai: `demo/FAJLTÉRKÉP.md`.
+
+
+## Kiegészítő fejlesztés – 2026-12-18 (szülői üzenetirányok és SZMK)
+
+### Demóban implementált
+- A riasztásküldés óvodai/admin szerepkörre korlátozott, három választható fokozattal.
+- A szülői felületből eltávolítottuk a riasztásindítás lehetőségét; a szülő üzenetet küldhet az óvodának.
+- Csoportos üzenet esetén a csoport két bemutató óvónője látja a beérkezett üzenetet.
+- Privát üzenet esetén csak a kiválasztott csoportos óvónő bemutató postaládájában jelenik meg.
+- Az óvónői nézetből válasz küldhető; a szülő a beszélgetésben látja a választ.
+- A nagycsaládos bemutató egy családi fiókhoz két különböző csoportba járó gyermeket kapcsol.
+- Szavazás kezdeményezése csak SZMK-jogosultságú szülői fiókból lehetséges; a jogosultságot az admin demófelületén állíthatja.
+- A többgyermekes család gyermekei külön-külön szavazhatnak, de gyermekenként továbbra is egy szavazat rögzíthető.
+
+### Ellenőrzés és korlátozások
+- A frissített JavaScript szintaktikai ellenőrzése sikeres.
+- A teljes böngészős, több szerepkörös interakciós és Android-eszközteszt még hátravan.
+- A demó minden adatot helyi böngészőtárban tárol; a szerepkörváltó nem valódi hitelesítés.
+- A csoportos/privát üzenetek adatvédelmi elkülönítését és az SZMK-jogosultságot élesben backend API policy-knek kell kikényszeríteniük.
+- A riasztási fokozat UI-ja nem jelent valódi push-kézbesítést vagy garantált hangos riasztást.
+- A backend migrációs/CI állapotát ez a demófejlesztés nem változtatja meg; a CI zöld állapota továbbra sincs igazolva.
