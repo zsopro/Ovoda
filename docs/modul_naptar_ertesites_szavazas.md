@@ -147,7 +147,7 @@ Ezek a funkciók csak a fenti backend-, adatbázis-, hitelesítési és kézbes�
 - Alternatív címzés: egy konkrét csoportos óvónő privát beszélgetése.
 - A csoportos üzenetet kizárólag a gyermek csoportjához rendelt óvónők láthatják.
 - A privát üzenetet kizárólag a kiválasztott óvónő és a családhoz rendelt szülői fiók láthatja.
-- A demóban óvónői szerepkör-váltó és csoporthoz rendelt óvónői fiókok segítik a jogosultsági út kipróbálását; az óvónő válaszolhat, a szülő pedig ugyanabban a beszélgetésben láthatja a választ.
+- A demóban óvónői szerepkör-váltó és csoporthoz rendelt óvónői fiókok segítik a jogosultsági út kipróbálását; a szülő és az óvónő ugyanabban a beszélgetésben kölcsönösen válaszolhat egymásnak.
 - Backendben az üzenetszál hozzáférését szerveroldali résztvevői lista és csoporttagság alapján kell ellenőrizni. A privát beszélgetés tartalmát az intézményi adminisztrátor sem kapja meg automatikusan; külön, naplózott kivételjog szükséges.
 
 ### Többgyermekes család
