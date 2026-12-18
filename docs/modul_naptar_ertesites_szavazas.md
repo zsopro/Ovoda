@@ -131,3 +131,41 @@ A demóban kizárólag fiktív adatok szerepelhetnek. Élesítés előtt szüks�
 A `demo/index.html` bemutató helyi böngészőtárban tárolja a teszt eseményeket, beállításokat, üzeneteket és szavazatokat. Ez eszközönkénti demonstráció; nem közös adatbázis, nem hitelesített hozzáférés, és nem garantálható vele a családok közötti egyszeri szavazat. A heti összefoglaló időzítése jelenleg csak beállításként menthető, automatikus küldést nem végez. A böngésző Notification API előtérben megjelenő helyi értesítést tud tesztelni, szerveres push-t és háttérben garantált riasztást nem.
 
 Ezek a funkciók csak a fenti backend-, adatbázis-, hitelesítési és kézbesítési lépések után tekinthetők élesnek.
+
+
+## 10. Jogosultsági és kommunikációs pontosítás – 2026-12-18
+
+### Irányított riasztás
+- A háromfokozatú riasztást kizárólag intézményi, erre jogosított dolgozó indíthatja a szülők felé.
+- A fokozatok: 1. tájékoztatás, 2. fontos, 3. azonnali intézkedés.
+- A szülői kliensben nincs riasztásindítási lehetőség. A szülő csak üzenetet küldhet az óvodának.
+- A riasztás célja lehet az egész intézmény vagy egy kijelölt csoport.
+
+### Szülő–óvónő üzenetküldés
+- A szülő csak olyan gyermek ügyében írhat, aki a saját családi fiókjához tartozik.
+- A címzett alapértelmezésben a gyermek csoportjának mindkét kijelölt óvónője.
+- Alternatív címzés: egy konkrét csoportos óvónő privát beszélgetése.
+- A csoportos üzenetet kizárólag a gyermek csoportjához rendelt óvónők láthatják.
+- A privát üzenetet kizárólag a kiválasztott óvónő és a családhoz rendelt szülői fiók láthatja.
+- A demóban óvónői szerepkör-váltó és csoporthoz rendelt óvónői fiókok segítik a jogosultsági út kipróbálását; az óvónő válaszolhat, a szülő pedig ugyanabban a beszélgetésben láthatja a választ.
+- Backendben az üzenetszál hozzáférését szerveroldali résztvevői lista és csoporttagság alapján kell ellenőrizni. A privát beszélgetés tartalmát az intézményi adminisztrátor sem kapja meg automatikusan; külön, naplózott kivételjog szükséges.
+
+### Többgyermekes család
+- Egy gondviselői fiókhoz több gyermek kapcsolható, akár eltérő csoportokból.
+- A szülői naptár, üzenetküldés és szavazási folyamat a kiválasztott család gyermekei között választhat.
+- A szavazat továbbra is gyermekhez kötött, nem szülői fiókhoz. Két különböző gyermek két külön szavazatot adhat le ugyanabban a szavazásban; ugyanazon gyermek két gondviselője együtt is csak egy szavazatot adhat le.
+
+### SZMK kezdeményezési jog
+- Szavazást csak SZMK-kezdeményezési jogosultsággal rendelkező szülő hozhat létre.
+- Minden szülői fiók – SZMK-jogosultságtól függetlenül – részt vehet a nyitott szavazásokban a család gyermekei nevében.
+- Az intézményi adminisztráció kezeli az SZMK-jogosultság kiosztását és visszavonását.
+- A jogosultságot éles rendszerben felhasználó–intézmény tagsághoz kell kötni és minden létrehozási API-kérésnél ellenőrizni kell.
+
+### Demóban kipróbálható
+- Szerepkörök: óvoda/admin, óvónő, szülő.
+- Óvónői fiókok: csoportonként két külön bemutató óvónő.
+- Csoportos és privát szülői üzenet, valamint óvónői válasz.
+- Nagycsaládos bemutató két, különböző csoportba járó gyermekkel.
+- SZMK-jogosultság adminisztrátori ki- és bekapcsolása, kezdeményezési gomb csak jogosult családi fióknál.
+
+A demó továbbra is kizárólag helyi böngészőtárat használ. A szerepkörváltó nem hitelesítés; a csoport- és privát üzenetek tényleges titkosságát, valamint az SZMK-jogosultságot éles környezetben csak szerveroldali hitelesítés, jogosultság-ellenőrzés és adatbázis biztosítja.
