@@ -90,3 +90,6 @@ A demo/index.html (FILE-ID: FILE-DEMO-PWA-INDEX-001) frissítése:
 - Óvónői bemutató szerepkör csoporthoz rendelt postaládát és válaszadást biztosít.
 - Nagycsaládos bemutató egy családi fiókban két különböző csoportú gyermeket mutat be.
 - SZMK-szavazás kezdeményezése csak az admin által jogosított családi fiók számára jelenik meg.
+
+
+A PWA service worker cache-verziója a 2026-12-18-i felületfrissítés miatt v2-re emelkedett.
