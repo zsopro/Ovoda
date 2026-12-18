@@ -129,3 +129,9 @@ Részletes követelmények: `docs/modul_naptar_ertesites_szavazas.md`. A bemutat
 - A Composer tesztparancs közvetlen PHPUnit-futtatásra váltott, a Mockery tesztfüggőség bekerült a fejlesztői függőségek közé.
 - A 50262244733 számú CI-futás a 1e255d972498b240fb22af62f9c928f89be2f4f1 commiton sikeres: Composer-validálás, függőségtelepítés, SQLite-előkészítés, migráció és PHPUnit tesztek mind zöldek.
 - A legutóbbi Pages build ugyanazon a commiton a lekérdezés pillanatában még folyamatban volt.
+
+
+### Végleges CI és Pages státusz – 2026-12-18
+- A véglegesített 8b6ac12e2330d9484efd208097dc759c5f9f246b commiton az ÓvodaKom CI sikeres: Composer, függőségtelepítés, Laravel migráció és PHPUnit tesztek mind sikeresen lefutottak.
+- Ugyanezen a commiton a GitHub Pages build és deployment is sikeres.
+- A demó publikált címe: https://zsopro.github.io/Ovoda/demo/
