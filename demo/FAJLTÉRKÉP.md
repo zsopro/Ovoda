@@ -83,3 +83,6 @@ A demo/index.html (FILE-ID: FILE-DEMO-PWA-INDEX-001) a következő bemutatófoly
 - **SZMK:** csak az admin által SZMK-jogosultsággal felruházott családi fiók kezdeményezhet szavazást; minden szülői fiók szavazhat.
 
 A bemutató óvónői fiókjai: Katica (2), Süni (2), Delfin (2). Az üzenetek és jogosultságok helyi böngészőtárban tárolódnak, nem valódi felhasználói fiókokhoz kapcsolódnak.
+
+
+A PWA service worker cache-verziója a módosított kliens miatt v2-re emelkedett; a régi cache az aktiváláskor törlődik.
