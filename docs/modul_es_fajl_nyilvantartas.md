@@ -127,3 +127,6 @@ A demo/index.html továbbra is a MOD-M1-PWA, MOD-M2-NOTIFY és MOD-M3-SZMK-POLL 
 - SZMK kezdeményezési jogosultság adminisztratív kiosztása.
 
 A fenti funkciók demóállapotúak; a hozzáférés-ellenőrzést éles környezetben a backend MOD-M0-AUTHZ, MOD-M5-CHILD-FAMILY, MOD-M2-MSG és MOD-M3-POLL moduljai végzik.
+
+
+A composer.json fejlesztői függőségei között a PHPUnit mellett Mockery is szerepel; a Composer test script közvetlenül a vendor/bin/phpunit futtatható állományt hívja. A CI workflow a Laravel cache és storage írható könyvtárait a Composer- és migrációs lépések előtt előkészíti.
