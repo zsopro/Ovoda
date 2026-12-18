@@ -68,3 +68,15 @@ Az első működő webes verzió szakaszait az [első weboldal fejlesztési terv
 A teljes, M7-ig tartó webes fejlesztési terv – beleértve a felhasználói profilokat, gyermekprofilokat és családi/gondviselői kapcsolatokat – az [első weboldal fejlesztési tervben](elso_mukodo_weboldal_fejlesztesi_terv.md) található.
 
 A fájlok egyedi FILE-ID-je, elsődleges MOD-ID-je, közvetlen DEPENDS_ON és USED_BY kapcsolata a [központi nyilvántartásban](modul_es_fajl_nyilvantartas.md) található. A teljes logikai kapcsolatot a [modulfüggőségi térkép](modul_fuggosegi_terkep.md) mutatja. Új fájl csak azonosítóval és kapcsolati metaadatokkal kerülhet be.
+
+## PWA és interaktív óvodai demó – 2026-12-18
+
+A `demo/` könyvtár a telepíthető, mobilra optimalizált bemutatóalkalmazást tartalmazza:
+- `demo/index.html` – közös intézményvezetői/szülői felület; éves események, értesítések, heti összefoglaló-beállítás és SZMK-szavazási demó.
+- `demo/ovodakom-mintaadatok.csv` – kizárólag fiktív gyermek- és gondviselői adatok.
+- `demo/manifest.webmanifest` – PWA telepítési metaadatok.
+- `demo/sw.js` – statikus alkalmazásváz gyorsítótárazása.
+- `demo/icon.svg` – alkalmazásikon.
+- `demo/FAJLTÉRKÉP.md` – a bemutató részletes fájl- és adatkapcsolati jegyzéke.
+
+A naptár, értesítések, összefoglaló-beállítás és szavazatok a bemutatóban helyi böngészőtárban maradnak. Valódi többfelhasználós használat előtt backend API, hitelesítés, jogosultságellenőrzés, adatbázis és ütemezett értesítési szolgáltatás szükséges. A PWA nem natív Android APK.
