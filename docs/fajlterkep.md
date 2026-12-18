@@ -80,3 +80,13 @@ A `demo/` könyvtár a telepíthető, mobilra optimalizált bemutatóalkalmazás
 - `demo/FAJLTÉRKÉP.md` – a bemutató részletes fájl- és adatkapcsolati jegyzéke.
 
 A naptár, értesítések, összefoglaló-beállítás és szavazatok a bemutatóban helyi böngészőtárban maradnak. Valódi többfelhasználós használat előtt backend API, hitelesítés, jogosultságellenőrzés, adatbázis és ütemezett értesítési szolgáltatás szükséges. A PWA nem natív Android APK.
+
+
+## 2026-12-18 – Szülői üzenetek, óvónői postaláda és SZMK-jogosultság
+
+A demo/index.html frissítése:
+- Óvodai riasztás csak intézményi szerepkörből indítható, három fokozattal.
+- Szülői üzenet a gyermek csoportjának két óvónőjéhez vagy egy kiválasztott óvónő privát postaládájába küldhető.
+- Óvónői bemutató szerepkör csoporthoz rendelt postaládát és válaszadást biztosít.
+- Nagycsaládos bemutató egy családi fiókban két különböző csoportú gyermeket mutat be.
+- SZMK-szavazás kezdeményezése csak az admin által jogosított családi fiók számára jelenik meg.
