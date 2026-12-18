@@ -44,3 +44,10 @@ Minden új fájl FILE-ID-t, minden funkcionális modul MOD-ID-t kap. A függős�
 
 ## Fejlesztési korlátozás
 A jelen munkafolyamat kizárólag a `te_test_com` ágon dolgozik. A `main` ágat nem módosítjuk.
+
+
+## Friss demófunkciók – 2026-12-18
+
+Az interaktív PWA-demóban már kipróbálható az óvodai riasztás és a szülői üzenetküldés elkülönítése, a csoport két óvónőjének postaládája, az egy óvónővel folytatott privát beszélgetés, a többgyermekes családi nézet és az SZMK-kezdeményezési jogosultság. Részletek: [kommunikációs és szavazási specifikáció](docs/modul_naptar_ertesites_szavazas.md).
+
+A fenti folyamatok jelenleg helyi demóadatokkal működnek; nem jelentenek valódi hitelesítést vagy több eszköz közötti szinkronizációt.
