@@ -115,3 +115,15 @@ Minden új fájl kap stabil FILE-ID és MOD-ID azonosítót, valamint PURPOSE, D
 | FILE-DOC-CALENDAR-NOTIFY-POLL-001 | docs/modul_naptar_ertesites_szavazas.md | MOD-M2-COMMUNICATION | Naptár, riasztás, heti összefoglaló, SZMK és biztonsági követelmények |
 
 A `demo/index.html` meglévő FILE-ID-je változatlan. A demó új funkcióit és korlátait a `demo/FAJLTÉRKÉP.md` részletezi.
+
+
+## 2026-12-18 – Kommunikációs és családi jogosultságok kiegészítése
+
+A demo/index.html továbbra is a MOD-M1-PWA, MOD-M2-NOTIFY és MOD-M3-SZMK-POLL demófelületeinek közös belépési fájlja. A benne kezelt új viselkedések:
+- intézményi riasztás három fokozattal, kizárólag óvodai szerepkörből;
+- szülői üzenet csoportos vagy egyetlen óvónőnek szóló címzéssel;
+- csoporthoz kötött óvónői postaláda és válasz;
+- többgyermekes családi fiók;
+- SZMK kezdeményezési jogosultság adminisztratív kiosztása.
+
+A fenti funkciók demóállapotúak; a hozzáférés-ellenőrzést éles környezetben a backend MOD-M0-AUTHZ, MOD-M5-CHILD-FAMILY, MOD-M2-MSG és MOD-M3-POLL moduljai végzik.
