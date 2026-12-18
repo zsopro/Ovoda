@@ -116,3 +116,10 @@ Részletes követelmények: `docs/modul_naptar_ertesites_szavazas.md`. A bemutat
 - A hiba nem SQL- vagy migrációs sémahiba volt. A CI workflow új, előkészítő lépést kapott, amely létrehozza a bootstrap/cache és a szükséges storage könyvtárakat, majd beállítja az írható jogosultságokat.
 - A javított workflow újrafutása a 7224f39da9f94e7ee2c650da72c006a75dfa6d19 commiton elindult; végleges siker még nincs igazolva.
 - A GitHub Pages build a demo-felületet tartalmazó def16b82f89ef919766573d4c7692c30a1e1860a commiton sikeres lett. A legutolsó workflow-javító commit Pages-futása még folyamatban van.
+
+
+### PHPUnit parancs javítása – 2026-12-18
+- A cache-könyvtár javítása után a migráció már sikeres volt, a CI a tesztfuttatásnál állt meg.
+- A log szerint az artisan test parancs nincs regisztrálva ebben a Laravel-projektkonfigurációban.
+- A composer.json test scriptje most közvetlenül a telepített PHPUnit binárist indítja: @php vendor/bin/phpunit.
+- A friss CI-futás eredménye még várakozik; a tesztcsomag zöld állapotát csak a futás lezárása után lehet kijelenteni.
