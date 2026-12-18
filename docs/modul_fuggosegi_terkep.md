@@ -103,3 +103,37 @@ A gyermekprofilok és családi/gondviselői kapcsolatok a teljes terv M5 szakasz
 | 7 | Webes felület | Szerepkör szerinti navigáció és hibakezelés működik |
 
 A middleware forrása elkészült, de futtatással még nincs validálva, és nem helyettesíti a teljes authorization motort. A fájlazonosítók és a közvetlen fájlkapcsolatok hiteles nyilvántartása a `modul_es_fajl_nyilvantartas.md`.
+
+## Mobil PWA, éves naptár, riasztás és SZMK-szavazás – 2026-12-18
+
+### Demó fájlfüggőségek
+```text
+demo/index.html
+ ├── demo/manifest.webmanifest
+ ├── demo/sw.js
+ ├── demo/icon.svg
+ └── demo/ovodakom-mintaadatok.csv
+```
+
+A böngészőoldali bemutató a CSV-t tölti be, a változtatható demóadatokat pedig helyben tárolja. A service worker csak az alkalmazás statikus vázát és a fiktív CSV-t gyorsítótárazza.
+
+### Tervezett éles modulkapcsolatok
+```mermaid
+flowchart TD
+ AUTH[Hitelesítés és gondviselői kapcsolat] --> CAL[Éves naptár API]
+ AUTH --> POLL[Szavazás API]
+ AUTH --> PREF[Szülői értesítési beállítások]
+ CAL --> DIGEST[Heti összefoglaló ütemező]
+ CAL --> PUSH[Push értesítési szolgáltatás]
+ ALERT[Sürgős riasztás] --> PUSH
+ PUSH --> RECEIPT[Kézbesítési és nyugtázási napló]
+ POLL --> UNIQUE[UNIQUE poll_id + child_id]
+ CHILD[Gyermek/család adatmodell] --> AUTH
+ CHILD --> POLL
+ PWA[Web/PWA/Android kliens] --> AUTH
+ PWA --> CAL
+ PWA --> POLL
+ PWA --> PREF
+```
+
+Az egyedi szavazati korlátot kizárólag adatbázis-szintű `UNIQUE(poll_id, child_id)` és tranzakciós backend-ellenőrzés garantálhatja. A kliensoldali tiltás csak felhasználói visszajelzés. A részletes követelményeket a `docs/modul_naptar_ertesites_szavazas.md` rögzíti.
