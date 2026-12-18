@@ -89,7 +89,7 @@ Részletes követelmények: `docs/modul_naptar_ertesites_szavazas.md`. A bemutat
 - A szülői felületből eltávolítottuk a riasztásindítás lehetőségét; a szülő üzenetet küldhet az óvodának.
 - Csoportos üzenet esetén a csoport két bemutató óvónője látja a beérkezett üzenetet.
 - Privát üzenet esetén csak a kiválasztott csoportos óvónő bemutató postaládájában jelenik meg.
-- Az óvónői nézetből válasz küldhető; a szülő a beszélgetésben látja a választ.
+- Az óvónő és a szülő is válaszolhat ugyanabban a beszélgetésben. A privát üzenetszál csak a kijelölt óvónő és az érintett család számára látható a demó szerepkör-szűrésében.
 - A nagycsaládos bemutató egy családi fiókhoz két különböző csoportba járó gyermeket kapcsol.
 - Szavazás kezdeményezése csak SZMK-jogosultságú szülői fiókból lehetséges; a jogosultságot az admin demófelületén állíthatja.
 - A többgyermekes család gyermekei külön-külön szavazhatnak, de gyermekenként továbbra is egy szavazat rögzíthető.
