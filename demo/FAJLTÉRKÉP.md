@@ -75,7 +75,7 @@ A demóban hozzáadott funkciók:
 
 ## Jogosultsági és kommunikációs demófrissítés – 2026-12-18
 
-A demo/index.html a következő bemutatófolyamatokat tartalmazza:
+A demo/index.html (FILE-ID: FILE-DEMO-PWA-INDEX-001) a következő bemutatófolyamatokat tartalmazza:
 - **Óvoda/admin:** háromfokozatú, kizárólag intézményből indítható riasztás; SZMK-kezdeményezési jog kiosztása családi fiókoknak.
 - **Óvónő:** csoportonként két elkülönített bemutató fiók. A csoportos üzenetet mindkét óvónő látja; az egy óvónőnek címzett privát üzenetet csak a kiválasztott óvónő látja. Az óvónő válaszolhat a beszélgetésben.
 - **Szülő:** a saját családi fiókjához rendelt gyermek ügyében írhat. A címzett lehet a csoport mindkét óvónője vagy egy kiválasztott óvónő. A szülő nem indíthat riasztást.
