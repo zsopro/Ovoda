@@ -123,3 +123,9 @@ Részletes követelmények: `docs/modul_naptar_ertesites_szavazas.md`. A bemutat
 - A log szerint az artisan test parancs nincs regisztrálva ebben a Laravel-projektkonfigurációban.
 - A composer.json test scriptje most közvetlenül a telepített PHPUnit binárist indítja: @php vendor/bin/phpunit.
 - A friss CI-futás eredménye még várakozik; a tesztcsomag zöld állapotát csak a futás lezárása után lehet kijelenteni.
+
+
+### CI végső ellenőrzés – 2026-12-18
+- A Composer tesztparancs közvetlen PHPUnit-futtatásra váltott, a Mockery tesztfüggőség bekerült a fejlesztői függőségek közé.
+- A 50262244733 számú CI-futás a 1e255d972498b240fb22af62f9c928f89be2f4f1 commiton sikeres: Composer-validálás, függőségtelepítés, SQLite-előkészítés, migráció és PHPUnit tesztek mind zöldek.
+- A legutóbbi Pages build ugyanazon a commiton a lekérdezés pillanatában még folyamatban volt.
