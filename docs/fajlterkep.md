@@ -84,7 +84,7 @@ A naptár, értesítések, összefoglaló-beállítás és szavazatok a bemutat�
 
 ## 2026-12-18 – Szülői üzenetek, óvónői postaláda és SZMK-jogosultság
 
-A demo/index.html frissítése:
+A demo/index.html (FILE-ID: FILE-DEMO-PWA-INDEX-001) frissítése:
 - Óvodai riasztás csak intézményi szerepkörből indítható, három fokozattal.
 - Szülői üzenet a gyermek csoportjának két óvónőjéhez vagy egy kiválasztott óvónő privát postaládájába küldhető.
 - Óvónői bemutató szerepkör csoporthoz rendelt postaládát és válaszadást biztosít.
