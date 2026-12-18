@@ -101,3 +101,11 @@ Részletes követelmények: `docs/modul_naptar_ertesites_szavazas.md`. A bemutat
 - A csoportos/privát üzenetek adatvédelmi elkülönítését és az SZMK-jogosultságot élesben backend API policy-knek kell kikényszeríteniük.
 - A riasztási fokozat UI-ja nem jelent valódi push-kézbesítést vagy garantált hangos riasztást.
 - A backend migrációs/CI állapotát ez a demófejlesztés nem változtatja meg; a CI zöld állapota továbbra sincs igazolva.
+
+
+### Utóellenőrzés – 2026-12-18
+- A véglegesített demo/index.html JavaScript-részének szintaktikai ellenőrzése sikeres.
+- Ellenőriztük az HTML ID-k egyediségét: duplikált azonosító nincs.
+- Statikus ellenőrzés igazolta a szülői riasztásindítás tiltását, az óvónői csoportszűrést, a privát címzett ellenőrzését, a kétirányú válaszkezelőket, a gyermekazonosítós szavazatot, az SZMK-kezdeményezési korlátozást és az admin panelek szerepkör szerinti rejtését.
+- A PWA service worker cache-neve v2-re emelkedett, hogy a korábban telepített demó új statikus felületet töltsön be.
+- A teljes böngészős és Android-eszközös interakciós teszt továbbra sincs lefuttatva.
