@@ -109,7 +109,7 @@ Minden új fájl kap stabil FILE-ID és MOD-ID azonosítót, valamint PURPOSE, D
 ### Új fájlazonosítók
 | FILE-ID | Útvonal | Modul | Függőség / szerep |
 |---|---|---|---|
-| FILE-DEMO-PWA-MANIFEST-001 | demo/manifest.webmanifest | MOD-M1-PWA | PWA telepítési metaadat |
+| FILE-DEMO-PWA-INDEX-001 | demo/index.html | MOD-M1-PWA | Közös web/PWA kliens: naptár, intézményi riasztás, szülő–óvónő üzenetek, családi fiókok és SZMK-demó |\n| FILE-DEMO-PWA-MANIFEST-001 | demo/manifest.webmanifest | MOD-M1-PWA | PWA telepítési metaadat |
 | FILE-DEMO-PWA-SW-001 | demo/sw.js | MOD-M1-PWA | Statikus asset-cache |
 | FILE-DEMO-PWA-ICON-001 | demo/icon.svg | MOD-M1-PWA | PWA ikon |
 | FILE-DOC-CALENDAR-NOTIFY-POLL-001 | docs/modul_naptar_ertesites_szavazas.md | MOD-M2-COMMUNICATION | Naptár, riasztás, heti összefoglaló, SZMK és biztonsági követelmények |
