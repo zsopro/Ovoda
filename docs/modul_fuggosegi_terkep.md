@@ -137,3 +137,14 @@ flowchart TD
 ```
 
 Az egyedi szavazati korlátot kizárólag adatbázis-szintű `UNIQUE(poll_id, child_id)` és tranzakciós backend-ellenőrzés garantálhatja. A kliensoldali tiltás csak felhasználói visszajelzés. A részletes követelményeket a `docs/modul_naptar_ertesites_szavazas.md` rögzíti.
+
+
+## Jogosultsági és üzenetküldési kapcsolatok – 2026-12-18
+
+- Óvoda/admin → háromfokozatú intézményi riasztás → intézmény vagy kiválasztott csoport szülői fiókjai.
+- Szülői fiók → gyermek–csoport kapcsolat → csoport két óvónője (közös postaláda) vagy egy kijelölt óvónő (privát beszélgetés).
+- Óvónői fiók → saját csoport tagsága → csak a csoporthoz rendelt szülői üzenetek és privát címzettként neki küldött üzenetek.
+- Családi fiók → több gyermek → több csoportnaptár és gyermekenként külön szavazat.
+- SZMK-jogosultság → szavazás létrehozása; a szavazás leadása minden jogosult szülői fiók számára elérhető.
+
+Éles backendben a privát beszélgetéshez résztvevői hozzáférés-ellenőrzés, a csoportos postaládához óvónő–csoport tagság, a SZMK kezdeményezéshez pedig szerveroldali permission policy szükséges. A kliensoldali demó-szűrés nem biztonsági határ.
