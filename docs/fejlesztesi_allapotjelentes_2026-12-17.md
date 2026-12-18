@@ -56,3 +56,27 @@ A statikus bemutatóoldal GitHub Pages-en publikálva van. A Laravel backend ett
 5. M1 webes váz a részletes ütemterv szerint; utána M2 fiók/e-mail/tagság, M3 kommunikáció és M4 éves naptár.
 
 A módosítások kizárólag a `te_test_com` ágra kerülnek; a `main` ágat nem módosítottuk.
+
+## Kiegészítő fejlesztési állapot – 2026-12-18
+
+### Implementált bemutatófelület a `te_test_com` ágon
+- A korábbi egyszerű mobil vízszintes menü helyett mobilon rögzített, ikon-alapú alsó navigáció készült; az asztali oldalsó navigáció megmaradt.
+- A felület reszponzív kártyákat, mobilra igazított űrlapokat és Android PWA manifestet kapott.
+- Service worker és SVG alkalmazásikon került a `demo/` mappába.
+- A demóban intézményi/csoportos esemény rögzíthető, a szülő a saját csoportja programjait látja.
+- A heti összefoglaló napja és időpontja állítható és helyben menthető.
+- Az óvodai sürgős értesítés demója közzétehető; engedélyezett böngészőben előtérbeli helyi értesítés tesztelhető.
+- SZMK-javaslat és szavazás hozható létre, a „Tartózkodom” válasz választható, és a demó egy gyermekazonosítóhoz legfeljebb egy helyi szavazatot rögzít.
+- A kapcsolódó műszaki és termékkövetelmény külön specifikációba került.
+
+### Ellenőrzési korlátok és hátralévő élesítési feladatok
+- A JavaScript szintaktikai ellenőrzése sikeres.
+- A GitHub fájlok mentése megtörtént; Android eszközön történő telepítési és működési tesztet még nem igazoltunk.
+- A demó adatai a böngésző helyi tárában vannak; nincs több eszköz közötti szinkron.
+- A heti összefoglaló beállítása nem küld automatikusan e-mailt/push-t; szerveres ütemező szükséges.
+- A sürgős értesítés nem valódi háttérben küldött push és nem garantált hangos riasztás.
+- A szavazás helyi demókorlátozása nem biztonsági garancia; éles rendszerhez adatbázis UNIQUE(poll_id, child_id), tranzakció és gondviselői jogosultság-ellenőrzés szükséges.
+- Nincs natív Android APK és Play Áruház-csomag; a mostani Android cél a telepíthető PWA.
+- A korábbi Laravel CI/migrációs hiba javítása és zöld CI-futása továbbra is külön blokkoló feladat.
+
+Részletes követelmények: `docs/modul_naptar_ertesites_szavazas.md`. A bemutató fájljai és helyi tárolási korlátai: `demo/FAJLTÉRKÉP.md`.
