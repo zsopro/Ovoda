@@ -109,3 +109,10 @@ Részletes követelmények: `docs/modul_naptar_ertesites_szavazas.md`. A bemutat
 - Statikus ellenőrzés igazolta a szülői riasztásindítás tiltását, az óvónői csoportszűrést, a privát címzett ellenőrzését, a kétirányú válaszkezelőket, a gyermekazonosítós szavazatot, az SZMK-kezdeményezési korlátozást és az admin panelek szerepkör szerinti rejtését.
 - A PWA service worker cache-neve v2-re emelkedett, hogy a korábban telepített demó új statikus felületet töltsön be.
 - A teljes böngészős és Android-eszközös interakciós teszt továbbra sincs lefuttatva.
+
+
+### CI-hiba gyökérok és javítás – 2026-12-18
+- A 50261836359 futás naplójában a migráció előtt a Laravel ezt jelezte: a bootstrap/cache könyvtárnak léteznie és írhatónak kell lennie.
+- A hiba nem SQL- vagy migrációs sémahiba volt. A CI workflow új, előkészítő lépést kapott, amely létrehozza a bootstrap/cache és a szükséges storage könyvtárakat, majd beállítja az írható jogosultságokat.
+- A javított workflow újrafutása a 7224f39da9f94e7ee2c650da72c006a75dfa6d19 commiton elindult; végleges siker még nincs igazolva.
+- A GitHub Pages build a demo-felületet tartalmazó def16b82f89ef919766573d4c7692c30a1e1860a commiton sikeres lett. A legutolsó workflow-javító commit Pages-futása még folyamatban van.
