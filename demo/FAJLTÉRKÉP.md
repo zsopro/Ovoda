@@ -51,3 +51,23 @@ A `demo/index.html` fájl szerepkörváltóval két, egymástól elkülönített
 A szülői fiókválasztó három bemutatócsaládot kínál (csoportonként egyet), a CSV első gyermekrekordjának első gondviselőjével. A szerepkörváltó és a családfiók-váltó demonstrációs célú.
 
 **Biztonsági megjegyzés:** ez nem valódi bejelentkezés és nem szerveroldali jogosultságkezelés. A statikus CSV minden látogató számára elérhető, ezért kizárólag fiktív adatokkal publikálható. Éles rendszerben hitelesített felhasználói munkamenet, intézményhez és gyermekhez kötött szerveroldali hozzáférés-ellenőrzés, naplózás és adatvédelmi kontroll szükséges.
+
+## PWA és kibővített bemutatófelület – 2026-12-18
+
+| FILE-ID | Fájl | Modul | Szerep |
+|---|---|---|---|
+| `FILE-DEMO-PWA-MANIFEST-001` | `demo/manifest.webmanifest` | `MOD-M1-PWA` | Telepíthető PWA neve, kezdőútvonala, megjelenítése és ikonja. |
+| `FILE-DEMO-PWA-SW-001` | `demo/sw.js` | `MOD-M1-PWA` | Alkalmazásváz és statikus demóadatok gyorsítótárazása/offline indíthatósága. |
+| `FILE-DEMO-PWA-ICON-001` | `demo/icon.svg` | `MOD-M1-PWA` | ÓvodaKom alkalmazásikon. |
+
+A demó mobilnézete alsó, ikon-alapú navigációt, keskeny képernyőn egyoszlopos kártyákat, biztonságos területhez igazodó alsó sávot és mobilra optimalizált űrlapokat használ. A közös PWA felület Android Chrome-ból telepíthető.
+
+A demóban hozzáadott funkciók:
+- intézményi és csoportnaptár-esemény rögzítése;
+- szülői eseménynaptár csoportszűréssel;
+- heti összefoglaló nap- és időbeállításának helyi mentése;
+- óvodai sürgős közlemény közzététele, böngésző-értesítés engedélyezett előtérbeli tesztjével;
+- SZMK-javaslat és válaszlehetőségek felvitele;
+- „Tartózkodom” opció és gyermekazonosítóhoz kötött helyi demó-szavazat.
+
+**Korlátozás:** a demó az adatokat a böngésző `localStorage` tárában tárolja. Nem szinkronizál több telefon között, a szavazási korlátozás nem szerveroldali és nem tekinthető érvényes választási garanciának. Nincs valódi push, SMS/e-mail kézbesítés vagy automatikus heti levélküldés.
