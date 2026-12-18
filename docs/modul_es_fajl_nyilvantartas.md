@@ -94,3 +94,24 @@ Verzió: 1.4 | Dátum: 2026-12-17
 ## Kötelező változáskezelés
 
 Minden új fájl kap stabil FILE-ID és MOD-ID azonosítót, valamint PURPOSE, DEPENDS_ON, USED_BY, ACCESS és DATA-CLASS mezőt. Minden kódmódosítási csomagban frissítendő a fájlfejléc vagy formátumspecifikus metaadat, ez a nyilvántartás, a fájltérkép, a függőségi térkép és az állapotjelentés. Késznek csak az implementált, futtatással tesztelt és dokumentált elem nevezhető.
+
+## 2026-12-18 – új PWA és kommunikációs specifikáció
+
+### Új modulazonosítók
+| MOD-ID | Modul | Felelősség | Állapot |
+|---|---|---|---|
+| MOD-M1-PWA | Telepíthető mobil/web kliens | Reszponzív közös UI, PWA manifest, service worker | Demóban implementált; natív Android nincs |
+| MOD-M2-CALENDAR | Éves naptár | Intézményi és csoportos események, módosítások | Demóban helyi tárolással; backend tervezett |
+| MOD-M2-NOTIFY | Értesítések és sürgős riasztás | Push, kézbesítés, nyugtázás, tartalék csatorna | UI-demó; éles kézbesítés tervezett |
+| MOD-M2-DIGEST | Heti összefoglaló | Szülőnkénti időzítés, szerveres kiküldés | Beállító UI-demó; ütemező tervezett |
+| MOD-M3-SZMK-POLL | SZMK ötlet és szavazás | Moderált ötletek, gyermekenként egyszeri szavazat | UI-demó; adatbázis-garancia tervezett |
+
+### Új fájlazonosítók
+| FILE-ID | Útvonal | Modul | Függőség / szerep |
+|---|---|---|---|
+| FILE-DEMO-PWA-MANIFEST-001 | demo/manifest.webmanifest | MOD-M1-PWA | PWA telepítési metaadat |
+| FILE-DEMO-PWA-SW-001 | demo/sw.js | MOD-M1-PWA | Statikus asset-cache |
+| FILE-DEMO-PWA-ICON-001 | demo/icon.svg | MOD-M1-PWA | PWA ikon |
+| FILE-DOC-CALENDAR-NOTIFY-POLL-001 | docs/modul_naptar_ertesites_szavazas.md | MOD-M2-COMMUNICATION | Naptár, riasztás, heti összefoglaló, SZMK és biztonsági követelmények |
+
+A `demo/index.html` meglévő FILE-ID-je változatlan. A demó új funkcióit és korlátait a `demo/FAJLTÉRKÉP.md` részletezi.
